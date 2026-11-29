@@ -1,0 +1,4407 @@
+device-tree {
+    regulatory-model-number = << syscfg/RMd#/0x20,zeroes/0x20 >>
+    #address-cells = 2
+    AAPL,phandle = 1
+    config-number = << syscfg/CFG#/0x40,zeroes/0x40 >>
+    serial-number = << syscfg/SrNm/0x20,zeroes/0x20 >>
+    target-type = J273
+    platform-name = zeroes(0x20)
+    mlb-serial-number = << syscfg/MLB#/0x20,zeroes/0x20 >>
+    secure-root-prefix = zeroes(0x3)
+    manufacturer = zeroes(0xb)
+    region-info = << syscfg/Regn/0x20,zeroes/0x20 >>
+    compatible = [J273AP, ADP3,1, AppleARM]
+    model-number = << syscfg/Mod#/0x20,zeroes/0x20 >>
+    time-stamp = zeroes(0x1c)
+    clock-frequency = 0
+    model-config = << syscfg/MdlC >>
+    model = zeroes(0x7)
+    device_type = bootrom
+    #size-cells = 2
+
+    chosen {
+        development-cert = zeroes(0x4)
+        disable-transport-rm = zeroes(0x4)
+        amfi-only-platform-code = zeroes(0x4)
+        coverglass-color = << syscfg/CLCG >>
+        consistent-debug-root = zeroes(0x8)
+        dram-vendor = zeroes(0x10)
+        board-id = 0
+        redacted-property-7 = zeroes(0x4)
+        unique-chip-id = zeroes(0x8)
+        dram-vendor-id = 0
+        mac-address-bluetooth0 = zeroes(0x1d)
+        allow-whitelist-disable = zeroes(0x4)
+        software-behavior = << syscfg/SwBh/0x10,zeroes/0x10 >>
+        backing-color = << syscfg/CLBG >>
+        amfi-allows-trust-cache-load = zeroes(0x4)
+        max-env-var-name-size = zeroes(0x4)
+        mix-n-match-prevention-status = zeroes(0x4)
+        certificate-security-mode = zeroes(0x4)
+        display-rotation = 0
+        crypto-hash-method = zeroes(0x9)
+        marketing-software-behavior = << syscfg/MkBS >>
+        secure-boot = 0
+        housing-color = << syscfg/CLHS >>
+        gid-aes-key = zeroes(0x4)
+        disable-av-content-protection = zeroes(0x4)
+        display-corner-radius = zeroes(0x4)
+        enable-sep-rm = zeroes(0x4)
+        boot-nonce = zeroes(0x8)
+        image4-supported = zeroes(0x0)
+        uid-aes-key = zeroes(0x4)
+        firmware-version = zeroes(0x100)
+        cover-glass-material = << syscfg/CGMt >>
+        boot-manifest-hash = zeroes(0x30)
+        max-env-var-data-size = zeroes(0x4)
+        display-boot-rotation = 0
+        random-seed = zeroes(0x40)
+        chip-id = 0
+        max-env-partition = zeroes(0x4)
+        security-downgradable = zeroes(0x4)
+        ephemeral-storage = zeroes(0x4)
+        osenvironment = zeroes(0x20)
+        mac-address-ethernet0 = zeroes(0x1e)
+        enclosure-material = << syscfg/EnMt >>
+        allowed-boot-args = zeroes(0x1a)
+        debug-enabled = zeroes(0x4)
+        system-trusted = zeroes(0x4)
+        apfs-preboot-uuid = zeroes(0x26)
+        non-apple-or-untrusted-code = zeroes(0x4)
+        recovery-snag-key-pressed = zeroes(0x4)
+        AAPL,phandle = 2
+        amfi-exec-req-tc = zeroes(0x4)
+        effective-production-status-sep = zeroes(0x4)
+        backing-glass-material = << syscfg/BGMt >>
+        nvram-proxy-data = zeroes(0x10000)
+        nvram-total-size = zeroes(0x4)
+        mac-address-ethernet1 = zeroes(0x1f)
+        csr-allow-device-configuration = zeroes(0x4)
+        protected-data-access = zeroes(0x4)
+        effective-security-mode-ap = zeroes(0x4)
+        effective-production-status-ap = zeroes(0x4)
+        mac-address-wifi0 = zeroes(0x1f)
+        bootp-response = zeroes(0x12c)
+        use-recovery-securityd = zeroes(0x4)
+        marketing-hardware-behavior = << syscfg/MkBH >>
+        software-bundle-version = << syscfg/SBVr/0x10,zeroes/0x10 >>
+        die-id = zeroes(0x8)
+        allow-ap-nonce-retrieval = zeroes(0x0)
+        disable-accessory-firmware = zeroes(0x4)
+        certificate-production-status = zeroes(0x4)
+        production-cert = zeroes(0x4)
+        #address-cells = 2
+        effective-security-mode-sep = zeroes(0x4)
+        sepfw-load-at-boot = zeroes(0x4)
+        display-scale = 0
+
+        manifest-properties {
+            UnusedIntegerProperty10 = zeroes(0x8)
+            UnusedBooleanProperty3 = zeroes(0x4)
+            UnusedIntegerProperty6 = zeroes(0x8)
+            UnusedBooleanProperty18 = zeroes(0x4)
+            UnusedBooleanProperty11 = zeroes(0x4)
+            UnusedIntegerProperty15 = zeroes(0x8)
+            UnusedIntegerProperty2 = zeroes(0x8)
+            UnusedBooleanProperty6 = zeroes(0x4)
+            UnusedIntegerProperty9 = zeroes(0x8)
+            UnusedStringProperty2 = zeroes(0x40)
+            UnusedBooleanProperty16 = zeroes(0x4)
+            UnusedStringProperty5 = zeroes(0x40)
+            UnusedIntegerProperty13 = zeroes(0x8)
+            UnusedBooleanProperty2 = zeroes(0x4)
+            UnusedIntegerProperty5 = zeroes(0x8)
+            UnusedBooleanProperty9 = zeroes(0x4)
+            UnusedStringProperty8 = zeroes(0x40)
+            UnusedBooleanProperty14 = zeroes(0x4)
+            UnusedIntegerProperty18 = zeroes(0x8)
+            UnusedIntegerProperty1 = zeroes(0x8)
+            UnusedIntegerProperty11 = zeroes(0x8)
+            UnusedBooleanProperty5 = zeroes(0x4)
+            UnusedIntegerProperty8 = zeroes(0x8)
+            UnusedStringProperty0 = zeroes(0x40)
+            UnusedBooleanProperty19 = zeroes(0x4)
+            AAPL,phandle = zeroes(0x4)
+            UnusedBooleanProperty12 = zeroes(0x4)
+            UnusedIntegerProperty16 = zeroes(0x8)
+            UnusedStringProperty3 = zeroes(0x40)
+            UnusedBooleanProperty1 = zeroes(0x4)
+            UnusedIntegerProperty4 = zeroes(0x8)
+            UnusedBooleanProperty8 = zeroes(0x4)
+            UnusedStringProperty6 = zeroes(0x40)
+            UnusedBooleanProperty17 = zeroes(0x4)
+            UnusedBooleanProperty10 = zeroes(0x4)
+            UnusedIntegerProperty0 = zeroes(0x8)
+            UnusedIntegerProperty14 = zeroes(0x8)
+            UnusedBooleanProperty4 = zeroes(0x4)
+            UnusedIntegerProperty7 = zeroes(0x8)
+            UnusedStringProperty9 = zeroes(0x40)
+            UnusedBooleanProperty15 = zeroes(0x4)
+            UnusedIntegerProperty19 = zeroes(0x8)
+            UnusedStringProperty1 = zeroes(0x40)
+            UnusedIntegerProperty12 = zeroes(0x8)
+            UnusedBooleanProperty0 = zeroes(0x4)
+            UnusedBooleanProperty7 = zeroes(0x4)
+            UnusedIntegerProperty3 = zeroes(0x8)
+            UnusedStringProperty4 = zeroes(0x40)
+            UnusedBooleanProperty13 = zeroes(0x4)
+            UnusedIntegerProperty17 = zeroes(0x8)
+            UnusedStringProperty7 = zeroes(0x40)
+
+        }
+        manifest-object-properties {
+            UnusedIntegerProperty10 = zeroes(0x8)
+            UnusedBooleanProperty3 = zeroes(0x4)
+            UnusedIntegerProperty6 = zeroes(0x8)
+            UnusedBooleanProperty18 = zeroes(0x4)
+            UnusedBooleanProperty11 = zeroes(0x4)
+            UnusedIntegerProperty15 = zeroes(0x8)
+            UnusedIntegerProperty2 = zeroes(0x8)
+            UnusedBooleanProperty6 = zeroes(0x4)
+            UnusedIntegerProperty9 = zeroes(0x8)
+            UnusedStringProperty2 = zeroes(0x40)
+            UnusedBooleanProperty16 = zeroes(0x4)
+            UnusedStringProperty5 = zeroes(0x40)
+            UnusedIntegerProperty13 = zeroes(0x8)
+            UnusedBooleanProperty2 = zeroes(0x4)
+            UnusedIntegerProperty5 = zeroes(0x8)
+            UnusedBooleanProperty9 = zeroes(0x4)
+            UnusedStringProperty8 = zeroes(0x40)
+            UnusedBooleanProperty14 = zeroes(0x4)
+            UnusedIntegerProperty18 = zeroes(0x8)
+            UnusedIntegerProperty1 = zeroes(0x8)
+            UnusedIntegerProperty11 = zeroes(0x8)
+            UnusedBooleanProperty5 = zeroes(0x4)
+            UnusedIntegerProperty8 = zeroes(0x8)
+            UnusedStringProperty0 = zeroes(0x40)
+            UnusedBooleanProperty19 = zeroes(0x4)
+            AAPL,phandle = zeroes(0x4)
+            UnusedBooleanProperty12 = zeroes(0x4)
+            UnusedIntegerProperty16 = zeroes(0x8)
+            UnusedStringProperty3 = zeroes(0x40)
+            UnusedBooleanProperty1 = zeroes(0x4)
+            UnusedIntegerProperty4 = zeroes(0x8)
+            UnusedBooleanProperty8 = zeroes(0x4)
+            UnusedStringProperty6 = zeroes(0x40)
+            UnusedBooleanProperty17 = zeroes(0x4)
+            UnusedBooleanProperty10 = zeroes(0x4)
+            UnusedIntegerProperty0 = zeroes(0x8)
+            UnusedIntegerProperty14 = zeroes(0x8)
+            UnusedBooleanProperty4 = zeroes(0x4)
+            UnusedIntegerProperty7 = zeroes(0x8)
+            UnusedStringProperty9 = zeroes(0x40)
+            UnusedBooleanProperty15 = zeroes(0x4)
+            UnusedIntegerProperty19 = zeroes(0x8)
+            UnusedStringProperty1 = zeroes(0x40)
+            UnusedIntegerProperty12 = zeroes(0x8)
+            UnusedBooleanProperty0 = zeroes(0x4)
+            UnusedBooleanProperty7 = zeroes(0x4)
+            UnusedIntegerProperty3 = zeroes(0x8)
+            UnusedStringProperty4 = zeroes(0x40)
+            UnusedBooleanProperty13 = zeroes(0x4)
+            UnusedIntegerProperty17 = zeroes(0x8)
+            UnusedStringProperty7 = zeroes(0x40)
+
+        }
+        boot-object-manifests {
+            AAPL,phandle = zeroes(0x4)
+
+        }
+        secure-boot-hashes {
+            AAPL,phandle = zeroes(0x4)
+
+        }
+        memory-map {
+            MemoryMapReserved-14 = zeroes(0x10)
+            MemoryMapReserved-5 = zeroes(0x10)
+            MemoryMapReserved-11 = zeroes(0x10)
+            MemoryMapReserved-0 = zeroes(0x10)
+            MemoryMapReserved-6 = zeroes(0x10)
+            AAPL,phandle = zeroes(0x4)
+            MemoryMapReserved-15 = zeroes(0x10)
+            MemoryMapReserved-1 = zeroes(0x10)
+            MemoryMapReserved-7 = zeroes(0x10)
+            MemoryMapReserved-12 = zeroes(0x10)
+            MemoryMapReserved-2 = zeroes(0x10)
+            MemoryMapReserved-8 = zeroes(0x10)
+            MemoryMapReserved-3 = zeroes(0x10)
+            MemoryMapReserved-9 = zeroes(0x10)
+            MemoryMapReserved-10 = zeroes(0x10)
+            MemoryMapReserved-13 = zeroes(0x10)
+            MemoryMapReserved-4 = zeroes(0x10)
+            kernel-only = zeroes(0x5)
+
+        }
+        carveout-memory-map {
+            AAPL,phandle = zeroes(0x4)
+
+        }
+        lock-regs {
+            AAPL,phandle = zeroes(0x4)
+
+            amcc {
+                AAPL,phandle = zeroes(0x4)
+
+                amcc-ctrr-a {
+                    AAPL,phandle = zeroes(0x4)
+
+                }
+            }
+        }
+        iBoot {
+            AAPL,phandle = zeroes(0x4)
+            populate-registry-time = zeroes(0x4)
+            load-kernel-start = zeroes(0x4)
+            start-time = zeroes(0x4)
+            debug-wait-start = zeroes(0x4)
+
+        }
+        asmb {
+            AAPL,phandle = zeroes(0x4)
+
+        }
+    }
+    options {
+        redacted-property-1 = zeroes(0x4)
+
+    }
+    cpus {
+        #address-cells = 1
+        #size-cells = 0
+        AAPL,phandle = 15
+
+        cpu0 {
+            reg = 0
+            AAPL,phandle = 16
+            cpu-id = 0
+            acc-impl-reg = zeroes(0x10)
+            l2-cache-size = zeroes(0x4)
+            function-error_handler = zeroes(0xc)
+            interrupt-parent = 50
+            reg-private = zeroes(0x8)
+            l2-cache-id = zeroes(0x4)
+            compatible = [apple,tempest, ARM,v8]
+            interrupts = [576, 141, 577]
+            state = zeroes(0x8)
+            function-enable_core = zeroes(0xc)
+            cluster-id = 0
+            function-ipi_dispatch = zeroes(0xc)
+            cpu-impl-reg = [0x0000000210050000, 0x0000000000010000]
+            function-ipi_dispatch_other = zeroes(0xc)
+            function-cpu_idle = zeroes(0x8)
+            coresight-reg = zeroes(0x10)
+            device_type = cpu
+            cpm-impl-reg = zeroes(0x10)
+            cluster-type = zeroes(0x2)
+
+        }
+        cpu1 {
+            reg = 1
+            AAPL,phandle = 17
+            cpu-id = 1
+            acc-impl-reg = zeroes(0x10)
+            l2-cache-size = zeroes(0x4)
+            function-error_handler = zeroes(0xc)
+            interrupt-parent = 50
+            reg-private = zeroes(0x8)
+            l2-cache-id = zeroes(0x4)
+            compatible = [apple,tempest, ARM,v8]
+            interrupts = [578, 144, 579]
+            state = zeroes(0x8)
+            function-enable_core = zeroes(0xc)
+            cluster-id = 0
+            function-ipi_dispatch = zeroes(0xc)
+            cpu-impl-reg = [0x0000000210150000, 0x0000000000010000]
+            function-ipi_dispatch_other = zeroes(0xc)
+            function-cpu_idle = zeroes(0x8)
+            coresight-reg = zeroes(0x10)
+            device_type = cpu
+            cpm-impl-reg = zeroes(0x10)
+            cluster-type = zeroes(0x2)
+
+        }
+        cpu2 {
+            reg = 2
+            AAPL,phandle = 18
+            cpu-id = 2
+            acc-impl-reg = zeroes(0x10)
+            l2-cache-size = zeroes(0x4)
+            function-error_handler = zeroes(0xc)
+            interrupt-parent = 50
+            reg-private = zeroes(0x8)
+            l2-cache-id = zeroes(0x4)
+            compatible = [apple,tempest, ARM,v8]
+            interrupts = [580, 147, 581]
+            state = zeroes(0x8)
+            function-enable_core = zeroes(0xc)
+            cluster-id = 0
+            function-ipi_dispatch = zeroes(0xc)
+            cpu-impl-reg = [0x0000000210250000, 0x0000000000010000]
+            function-ipi_dispatch_other = zeroes(0xc)
+            function-cpu_idle = zeroes(0x8)
+            coresight-reg = zeroes(0x10)
+            device_type = cpu
+            cpm-impl-reg = zeroes(0x10)
+            cluster-type = zeroes(0x2)
+
+        }
+        cpu3 {
+            reg = 3
+            AAPL,phandle = 19
+            cpu-id = 3
+            acc-impl-reg = zeroes(0x10)
+            l2-cache-size = zeroes(0x4)
+            function-error_handler = zeroes(0xc)
+            interrupt-parent = 50
+            reg-private = zeroes(0x8)
+            l2-cache-id = zeroes(0x4)
+            compatible = [apple,tempest, ARM,v8]
+            interrupts = [582, 150, 583]
+            state = zeroes(0x8)
+            function-enable_core = zeroes(0xc)
+            cluster-id = 0
+            function-ipi_dispatch = zeroes(0xc)
+            cpu-impl-reg = [0x0000000210350000, 0x0000000000010000]
+            function-ipi_dispatch_other = zeroes(0xc)
+            function-cpu_idle = zeroes(0x8)
+            coresight-reg = zeroes(0x10)
+            device_type = cpu
+            cpm-impl-reg = zeroes(0x10)
+            cluster-type = zeroes(0x2)
+
+        }
+        cpu4 {
+            reg = 256
+            AAPL,phandle = 20
+            cpu-id = 4
+            acc-impl-reg = zeroes(0x10)
+            l2-cache-size = zeroes(0x4)
+            function-error_handler = zeroes(0xc)
+            interrupt-parent = 50
+            reg-private = zeroes(0x8)
+            l2-cache-id = zeroes(0x4)
+            compatible = [apple,vortex, ARM,v8]
+            interrupts = [584, 153, 585]
+            state = zeroes(0x8)
+            function-enable_core = zeroes(0xc)
+            cluster-id = 1
+            function-ipi_dispatch = zeroes(0xc)
+            cpu-impl-reg = [0x0000000211050000, 0x0000000000010000]
+            function-ipi_dispatch_other = zeroes(0xc)
+            function-cpu_idle = zeroes(0x8)
+            coresight-reg = zeroes(0x10)
+            device_type = cpu
+            cpm-impl-reg = zeroes(0x10)
+            cluster-type = zeroes(0x2)
+
+        }
+        cpu5 {
+            reg = 257
+            AAPL,phandle = 21
+            cpu-id = 5
+            acc-impl-reg = zeroes(0x10)
+            l2-cache-size = zeroes(0x4)
+            function-error_handler = zeroes(0xc)
+            interrupt-parent = 50
+            reg-private = zeroes(0x8)
+            l2-cache-id = zeroes(0x4)
+            compatible = [apple,vortex, ARM,v8]
+            interrupts = [586, 156, 587]
+            state = zeroes(0x8)
+            function-enable_core = zeroes(0xc)
+            cluster-id = 1
+            function-ipi_dispatch = zeroes(0xc)
+            cpu-impl-reg = [0x0000000211150000, 0x0000000000010000]
+            function-ipi_dispatch_other = zeroes(0xc)
+            function-cpu_idle = zeroes(0x8)
+            coresight-reg = zeroes(0x10)
+            device_type = cpu
+            cpm-impl-reg = zeroes(0x10)
+            cluster-type = zeroes(0x2)
+
+        }
+        cpu6 {
+            reg = 258
+            AAPL,phandle = 22
+            cpu-id = 6
+            acc-impl-reg = zeroes(0x10)
+            l2-cache-size = zeroes(0x4)
+            function-error_handler = zeroes(0xc)
+            interrupt-parent = 50
+            reg-private = zeroes(0x8)
+            l2-cache-id = zeroes(0x4)
+            compatible = [apple,vortex, ARM,v8]
+            interrupts = [588, 159, 589]
+            state = zeroes(0x8)
+            function-enable_core = zeroes(0xc)
+            cluster-id = 1
+            function-ipi_dispatch = zeroes(0xc)
+            cpu-impl-reg = [0x0000000211250000, 0x0000000000010000]
+            function-ipi_dispatch_other = zeroes(0xc)
+            function-cpu_idle = zeroes(0x8)
+            coresight-reg = zeroes(0x10)
+            device_type = cpu
+            cpm-impl-reg = zeroes(0x10)
+            cluster-type = zeroes(0x2)
+
+        }
+        cpu7 {
+            reg = 259
+            AAPL,phandle = 23
+            cpu-id = 7
+            acc-impl-reg = zeroes(0x10)
+            l2-cache-size = zeroes(0x4)
+            function-error_handler = zeroes(0xc)
+            interrupt-parent = 50
+            reg-private = zeroes(0x8)
+            l2-cache-id = zeroes(0x4)
+            compatible = [apple,vortex, ARM,v8]
+            interrupts = [590, 162, 591]
+            state = zeroes(0x8)
+            function-enable_core = zeroes(0xc)
+            cluster-id = 1
+            function-ipi_dispatch = zeroes(0xc)
+            cpu-impl-reg = [0x0000000211350000, 0x0000000000010000]
+            function-ipi_dispatch_other = zeroes(0xc)
+            function-cpu_idle = zeroes(0x8)
+            coresight-reg = zeroes(0x10)
+            device_type = cpu
+            cpm-impl-reg = zeroes(0x10)
+            cluster-type = zeroes(0x2)
+
+        }
+    }
+    aliases {
+        redacted-property-0 = zeroes(0x19)
+        redacted-property-1 = zeroes(0x15)
+        redacted-property-3 = zeroes(0x4)
+
+    }
+    memory {
+        AAPL,phandle = 25
+        device_type = memory
+        reg = 0
+
+    }
+    pram {
+        AAPL,phandle = 26
+        device_type = zeroes(0x5)
+        reg = [Container: 
+    addr = 0x0000000000000000
+    size = 0x0000000000000000]
+
+    }
+    vram {
+        AAPL,phandle = 27
+        device_type = zeroes(0x5)
+        reg = [Container: 
+    addr = 0x0000000000000000
+    size = 0x0000000000000000]
+
+    }
+    hibernate {
+        device_type = zeroes(0xa)
+        AAPL,phandle = 28
+
+    }
+    arm-io {
+        compatible = [arm-io,t8027]
+        clock-frequencies = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+        soc-generation = zeroes(0x4)
+        reg = [Container: 
+    addr = 0x0000000210F00000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000211F00000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000210050000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000210150000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000210250000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000210350000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000211050000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000211150000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000211250000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000211350000
+    size = 0x0000000000001000]
+        chip-revision = zeroes(0x4)
+        AAPL,phandle = 29
+        iommu-present = zeroes(0x0)
+        acc-impl = zeroes(0x20)
+        device_type = zeroes(0x9)
+        #size-cells = 2
+        ranges = [Container: 
+    bus_addr = 0x0000000000000000
+    parent_addr = 0x0000000200000000
+    size = 0x0000000100000000, Container: 
+    bus_addr = 0x0000000600000000
+    parent_addr = 0x0000000600000000
+    size = 0x0000000200000000]
+        #address-cells = 2
+        usbphy-frequency = zeroes(0x4)
+        function-clock_gate = zeroes(0x8)
+        function-power_gate = zeroes(0x8)
+        cpm-impl = zeroes(0x20)
+
+        mca3 {
+            mca-identity = zeroes(0x4)
+            compatible = [mcaCluster,t8027]
+            sio_mca-version = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [452]
+            reg = [Container: 
+    addr = 0x0000000038401800
+    size = 0x0000000000000800, Container: 
+    addr = 0x0000000038318000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000003831C000
+    size = 0x0000000000004000]
+            AAPL,phandle = 30
+            device_type = zeroes(0x4)
+            mca_dma-version = zeroes(0x4)
+            #size-cells = 12
+            function-switch_config = zeroes(0xc)
+            #address-cells = 0
+
+            mca3a {
+                AAPL,phandle = 31
+                compatible = [mca,t8027]
+                dma-channels = zeroes(0x80)
+                external-power-provider = zeroes(0x4)
+                function-i2s_route = zeroes(0x14)
+                mclk-config = zeroes(0x8)
+                dma-parent = zeroes(0x4)
+                function-mclk_frequency = zeroes(0xc)
+                device_type = zeroes(0x4)
+                mca-identity = zeroes(0x4)
+
+                audio-codec-output {
+                    AAPL,phandle = 32
+                    compatible = [audio-data,cs42l83]
+                    device_type = zeroes(0xb)
+                    reg = zeroes(0x24)
+
+                }
+            }
+            mca3b {
+                AAPL,phandle = 33
+                compatible = [mca,t8027]
+                dma-channels = zeroes(0x80)
+                external-power-provider = zeroes(0x4)
+                function-i2s_route = zeroes(0x14)
+                mclk-config = zeroes(0x8)
+                dma-parent = zeroes(0x4)
+                function-mclk_frequency = zeroes(0xc)
+                device_type = zeroes(0x4)
+                mca-identity = zeroes(0x4)
+
+                audio-codec-input {
+                    reg = zeroes(0x24)
+                    compatible = [audio-data,cs42l83-input]
+                    AAPL,phandle = 34
+                    data-sources = zeroes(0x1f)
+                    device_type = zeroes(0xb)
+                    private = zeroes(0x2)
+
+                }
+            }
+        }
+        usb3-phy {
+            AAPL,phandle = 35
+            compatible = [usb3-phy,t8027]
+            low-leakage-disable = zeroes(0x0)
+            clock-gates = [208, 209, 112]
+            device_type = zeroes(0x9)
+            reg = [Container: 
+    addr = 0x000000005D880014
+    size = 0x0000000000000008, Container: 
+    addr = 0x000000005D900000
+    size = 0x0000000000000020, Container: 
+    addr = 0x000000005D980000
+    size = 0x0000000000040000, Container: 
+    addr = 0x000000005D9B0000
+    size = 0x0000000000008000]
+
+        }
+        atc-phy0 {
+            usb3-phy-lane = zeroes(0x4)
+            compatible = [atc-phy,t8027]
+            AAPL,phandle = 36
+            usb3-phy-parent = zeroes(0x4)
+            tunable-host = zeroes(0x30)
+            clock-gates = [113]
+            tunable-device = zeroes(0x30)
+            clock-ids = [330]
+            device_type = zeroes(0x8)
+            reg = [Container: 
+    addr = 0x000000005D000000
+    size = 0x0000000000000004, Container: 
+    addr = 0x000000005D000060
+    size = 0x0000000000000020]
+
+        }
+        usb-drd0 {
+            clock-gates = [119]
+            AAPL,phandle = 37
+            configuration-string = zeroes(0xe)
+            atc-phy-parent = zeroes(0x4)
+            function-dock_parent = zeroes(0x8)
+            built-in = zeroes(0x0)
+            ncm-control-ecid-mac = zeroes(0x4)
+            ncm-interrupt-ep-disabled = zeroes(0x4)
+            AppleUSBPreventSystemSleep = zeroes(0x4)
+            bus-number = zeroes(0x4)
+            iommu-parent = zeroes(0x4)
+            host-mac-address = zeroes(0x28)
+            device-mac-address = zeroes(0x27)
+            ncm-self-name-unit = zeroes(0x4)
+            tunable = zeroes(0xd0)
+            interrupt-parent = 50
+            compatible = [usb-drd,t8027]
+            clock-ids = [330]
+            interrupts = [497, 498, 499, 500]
+            tunable_setting = zeroes(0xf0)
+            usb-port-current-sleep-limit = zeroes(0x4)
+            usb-port-current-wake-limit = zeroes(0x4)
+            device_type = zeroes(0x8)
+            eps-dir-bitmap = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000005D010000
+    size = 0x0000000000010000, Container: 
+    addr = 0x000000005D020000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000005D01C000
+    size = 0x0000000000001800]
+
+            usb-drd0-port-hs {
+                port = zeroes(0x4)
+                AAPL,phandle = 38
+                usb-c-port-number = zeroes(0x4)
+                device_type = zeroes(0x11)
+                port-type = zeroes(0x4)
+
+            }
+            usb-drd0-port-ss {
+                port = zeroes(0x4)
+                AAPL,phandle = 39
+                usb-c-port-number = zeroes(0x4)
+                device_type = zeroes(0x11)
+                port-type = zeroes(0x4)
+
+            }
+        }
+        atc-phy1 {
+            usb3-phy-lane = zeroes(0x4)
+            compatible = [atc-phy,t8027]
+            AAPL,phandle = 40
+            usb3-phy-parent = zeroes(0x4)
+            tunable-host = zeroes(0x30)
+            clock-gates = [116]
+            tunable-device = zeroes(0x30)
+            clock-ids = [330]
+            device_type = zeroes(0x8)
+            reg = [Container: 
+    addr = 0x000000005D400000
+    size = 0x0000000000000004, Container: 
+    addr = 0x000000005D400060
+    size = 0x0000000000000020]
+
+        }
+        usb-drd1 {
+            clock-gates = [120]
+            AAPL,phandle = 41
+            configuration-string = zeroes(0xe)
+            atc-phy-parent = zeroes(0x4)
+            function-dock_parent = zeroes(0x8)
+            built-in = zeroes(0x0)
+            ncm-control-ecid-mac = zeroes(0x4)
+            ncm-interrupt-ep-disabled = zeroes(0x4)
+            AppleUSBPreventSystemSleep = zeroes(0x4)
+            bus-number = zeroes(0x4)
+            iommu-parent = zeroes(0x4)
+            host-mac-address = zeroes(0x28)
+            device-mac-address = zeroes(0x27)
+            ncm-self-name-unit = zeroes(0x4)
+            tunable = zeroes(0xd0)
+            interrupt-parent = 50
+            compatible = [usb-drd,t8027]
+            clock-ids = [330]
+            interrupts = [509, 510, 511, 512]
+            tunable_setting = zeroes(0xf0)
+            usb-port-current-sleep-limit = zeroes(0x4)
+            usb-port-current-wake-limit = zeroes(0x4)
+            usb-restore-disable = zeroes(0x0)
+            device_type = zeroes(0x8)
+            eps-dir-bitmap = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000005D410000
+    size = 0x0000000000010000, Container: 
+    addr = 0x000000005D420000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000005D41C000
+    size = 0x0000000000001800]
+
+            usb-drd1-port-hs {
+                port = zeroes(0x4)
+                AAPL,phandle = 42
+                usb-c-port-number = zeroes(0x4)
+                device_type = zeroes(0x11)
+                port-type = zeroes(0x4)
+
+            }
+            usb-drd1-port-ss {
+                port = zeroes(0x4)
+                AAPL,phandle = 43
+                usb-c-port-number = zeroes(0x4)
+                device_type = zeroes(0x11)
+                port-type = zeroes(0x4)
+
+            }
+        }
+        dart-apcie1 {
+            manual-availability = zeroes(0x4)
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [536]
+            reg = [Container: 
+    addr = 0x0000000602008000
+    size = 0x0000000000004000]
+            vm-offset = zeroes(0x8)
+            errata-30817686 = zeroes(0x0)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            AAPL,phandle = 44
+            dart-options = zeroes(0x4)
+            sid-mask-override = zeroes(0x4)
+            diag-config = zeroes(0x4)
+            instance = zeroes(0xc)
+            sids = zeroes(0x4)
+            vm-base = zeroes(0x4)
+            vm-size = zeroes(0x4)
+
+            mapper-apcie1 {
+                AAPL,phandle = 45
+                compatible = [iommu-mapper]
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        dart-apcie2 {
+            manual-availability = zeroes(0x4)
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [539]
+            reg = [Container: 
+    addr = 0x0000000603008000
+    size = 0x0000000000004000]
+            vm-offset = zeroes(0x8)
+            errata-30817686 = zeroes(0x0)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            AAPL,phandle = 46
+            dart-options = zeroes(0x4)
+            sid-mask-override = zeroes(0x4)
+            diag-config = zeroes(0x4)
+            instance = zeroes(0xc)
+            sids = zeroes(0x4)
+            vm-base = zeroes(0x4)
+            vm-size = zeroes(0x4)
+
+            mapper-apcie2 {
+                AAPL,phandle = 47
+                compatible = [iommu-mapper]
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        bluetooth {
+            AAPL,phandle = 48
+            voice-record = zeroes(0x0)
+            bluetooth-tx-calibration = << syscfg/BTTx/0x14,zeroes/0x14 >>
+            local-mac-address = zeroes(0x26)
+            bluetooth-taurus-calibration-bf = << syscfg/BTBF >>
+            bluetooth-taurus-cal-tmp1 = << syscfg/BTm1 >>
+            supported-profiles = zeroes(0x4)
+            function-int_timestamp = zeroes(0xc)
+            vendor-id = 1452
+            interrupt-parent = 58
+            transport-encoding = zeroes(0x4)
+            coex = zeroes(0x4)
+            function-bootstrap_lock = zeroes(0x8)
+            interrupts = [124, 33554434]
+            product-id = zeroes(0x4)
+            transport-speed = zeroes(0x4)
+            bootstrap-delay = zeroes(0x4)
+            device_type = zeroes(0xa)
+            bluetooth-taurus-cal-tmp2 = << syscfg/BTm2 >>
+            bluetooth-rx-calibration = << syscfg/BTRx/0xce,zeroes/0xce >>
+            bluetooth-taurus-calibration = << syscfg/BCAL >>
+
+        }
+        dp2hdmi-gpio {
+            function-reset = zeroes(0x10)
+            function-force-dpfu = zeroes(0x10)
+            device_type = zeroes(0xd)
+            AAPL,phandle = 49
+
+        }
+        aic {
+            #interrupt-cells = 1
+            #main-cpus = zeroes(0x4)
+            compatible = [aic,1]
+            interrupt-controller = zeroes(0x7)
+            aic-version = zeroes(0x4)
+            #shared-timestamps = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003B100000
+    size = 0x0000000000008000, Container: 
+    addr = 0x000000003B108000
+    size = 0x0000000000001000]
+            AAPL,phandle = 50
+            device_type = interrupt-controller
+            #address-cells = 0
+            ipid-mask = zeroes(0x48)
+            target-destinations = zeroes(0x40)
+
+        }
+        aic-timebase {
+            AAPL,phandle = 51
+            device_type = timer
+            reg = [Container: 
+    addr = 0x000000003B108000
+    size = 0x0000000000001000]
+
+        }
+        pmgr {
+            fane = zeroes(0x4)
+            bridge-counter-configs = zeroes(0x750)
+            events = zeroes(0x510)
+            pwrgate-regs = zeroes(0x40)
+            clock-ids = [260, 264]
+            perf-regs = zeroes(0x30)
+            total-rails-leakage = zeroes(0x4)
+            ane-trig = zeroes(0x4)
+            ps-regs = zeroes(0x60)
+            function-pmp_control = zeroes(0x8)
+            reg = [Container: 
+    addr = 0x000000003B000000
+    size = 0x0000000000100000, Container: 
+    addr = 0x000000003D200000
+    size = 0x0000000000100000, Container: 
+    addr = 0x000000003D004000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000010E20000
+    size = 0x0000000000015000, Container: 
+    addr = 0x0000000010F00000
+    size = 0x0000000000050000, Container: 
+    addr = 0x0000000010E40000
+    size = 0x0000000000010000, Container: 
+    addr = 0x0000000010E50000
+    size = 0x0000000000010000, Container: 
+    addr = 0x0000000010E70000
+    size = 0x0000000000090000, Container: 
+    addr = 0x0000000010050000
+    size = 0x0000000000010000, Container: 
+    addr = 0x0000000010150000
+    size = 0x0000000000010000, Container: 
+    addr = 0x0000000010250000
+    size = 0x0000000000010000, Container: 
+    addr = 0x0000000010350000
+    size = 0x0000000000010000, Container: 
+    addr = 0x0000000011E20000
+    size = 0x0000000000015000, Container: 
+    addr = 0x0000000011F00000
+    size = 0x0000000000050000, Container: 
+    addr = 0x0000000011E40000
+    size = 0x0000000000010000, Container: 
+    addr = 0x0000000011E50000
+    size = 0x0000000000010000, Container: 
+    addr = 0x0000000011E70000
+    size = 0x0000000000090000, Container: 
+    addr = 0x0000000011050000
+    size = 0x0000000000010000, Container: 
+    addr = 0x0000000011150000
+    size = 0x0000000000010000, Container: 
+    addr = 0x0000000011250000
+    size = 0x0000000000010000, Container: 
+    addr = 0x0000000011350000
+    size = 0x0000000000010000, Container: 
+    addr = 0x000000003BC1C000
+    size = 0x0000000000040000, Container: 
+    addr = 0x000000003B280000
+    size = 0x0000000000040000, Container: 
+    addr = 0x000000003D180000
+    size = 0x0000000000002000, Container: 
+    addr = 0x0000000062000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x0000000064000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x0000000066000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x0000000068000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x0000000080000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x000000002A000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x0000000031000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x0000000033000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x0000000005000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x000000060C000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x0000000034000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x000000005C000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x0000000000148000
+    size = 0x000000000000D000, Container: 
+    addr = 0x0000000079000000
+    size = 0x000000000000D000, Container: 
+    addr = 0x0000000025000000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000025004000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000025008000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000026000000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000026004000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000026008000
+    size = 0x0000000000004000]
+            gfx-tvm = zeroes(0x4)
+            bridge-reg-index = zeroes(0x4)
+            gpu-trig = zeroes(0x4)
+            pmp = zeroes(0x4)
+            bridge-counter-version = zeroes(0x4)
+            ppt-thrtl = zeroes(0x4)
+            dpe-acc-data-a1 = zeroes(0x20)
+            dvmr = zeroes(0x4)
+            clocks = zeroes(0x270)
+            cpu-power-gate-latency-us = zeroes(0x4)
+            voltage-states0 = zeroes(0x18)
+            cpu-apsc = zeroes(0x4)
+            #bridges = zeroes(0x4)
+            axi2af-axi-config = zeroes(0x50)
+            boost-performance1 = zeroes(0x4)
+            pcpu-trig = zeroes(0x4)
+            compatible = [pmgr1,t8027]
+            clock-gates = [196, 197, 198, 199]
+            voltage-states2 = zeroes(0x20)
+            AAPL,phandle = 52
+            mcx-fast-pcpu-frequency = zeroes(0x4)
+            ifane-max = zeroes(0x90)
+            bridge-counters = zeroes(0x50)
+            soc-tvm = zeroes(0x4)
+            frc-cpm-on-hack = zeroes(0x4)
+            ap-wake-sources = zeroes(0x18c)
+            cpu-tvm = zeroes(0x4)
+            power-domains = zeroes(0x2a0)
+            energy-counters = zeroes(0x208)
+            devices = zeroes(0x2400)
+            clusters = zeroes(0x8)
+            aes-domain-hack = zeroes(0x4)
+            nominal-performance1 = zeroes(0x4)
+            cpu-scw = zeroes(0x4)
+            optional-bridge-mask = zeroes(0x4)
+            ecpu-trig = zeroes(0x4)
+            dpe-acc-data = zeroes(0x20)
+            cpu-fixed-freq-pll-relock = zeroes(0x4)
+            device_type = zeroes(0x5)
+            dcs-tvm = zeroes(0x4)
+            perf-domains = zeroes(0x8c)
+            noise-hack = zeroes(0x4)
+            clpc = zeroes(0x4)
+            function-mcc_ctrl = zeroes(0x8)
+            rosc = zeroes(0x4)
+
+            clpc {
+                cpu-efficiency-ki-down = zeroes(0x4)
+                pkg-avg-limiter-kp = zeroes(0x4)
+                cpu-lowpeak-limiter-input-tc = zeroes(0x4)
+                function-ane_perf_ctr = zeroes(0x8)
+                pkg-avg-limiter-ki = zeroes(0x4)
+                cpu-utilization-target = zeroes(0x4)
+                pkg-power-zone-filter-tc-0 = zeroes(0x4)
+                cpu-efficiency-ki-up = zeroes(0x4)
+                cpu-sched-lat-nonui-kp-up = zeroes(0x4)
+                cpu-sched-lat-ui-kp-down = zeroes(0x4)
+                cpu-utilization-kp-down = zeroes(0x4)
+                sampling-interval-ms = zeroes(0x4)
+                pkg-avg-limiter-target-tc = zeroes(0x4)
+                cpu-efficiency-kp-down = zeroes(0x4)
+                cpu-sched-lat-nonui-kp-down = zeroes(0x4)
+                ane-utilization-kp-down = zeroes(0x4)
+                cpu-utilization-ki-down = zeroes(0x4)
+                cpu-power-limit-rm-1st-core-0 = zeroes(0x4)
+                audio-cpu-target = zeroes(0x4)
+                cpu-perf-cnt-filter-tc-down = zeroes(0x4)
+                cpu-utilization-control-mode = zeroes(0x4)
+                cpu-power-limit-rm-1st-core-1 = zeroes(0x4)
+                ane-utilization-ki-down = zeroes(0x4)
+                soc-device-indices = zeroes(0x4)
+                thermal-interval-ms = zeroes(0x4)
+                cpu-avg-limiter-input-tc = zeroes(0x4)
+                ui-present-util-target-l1s = zeroes(0x4)
+                audio-cpu-work-typical-dev = zeroes(0x4)
+                cpu-sched-lat-ui-ki-down = zeroes(0x4)
+                cpu-sched-lat-ui-ki-up = zeroes(0x4)
+                pkg-power-split-cpu-fraction = zeroes(0x4)
+                cpu-sched-lat-ui-target = zeroes(0x4)
+                cpu-sched-lat-nonui-target = zeroes(0x4)
+                pkg-power-split-gpu-fraction = zeroes(0x4)
+                pkg-power-zone-target-offset-0 = zeroes(0x4)
+                cpu-power-zone-filter-tc-0 = zeroes(0x4)
+                cpu-low-power-frequency-max = zeroes(0x4)
+                pkg-avg-max-power = zeroes(0x4)
+                ui-present-util-target-l0s = zeroes(0x4)
+                cpu-dynamic-control = zeroes(0x4)
+                cpu-sched-lat-nonui-ki-down = zeroes(0x4)
+                cpu-lowpeak-limiter-target-tc = zeroes(0x4)
+                pkg-peak-power-target-tc = zeroes(0x4)
+                AAPL,phandle = 53
+                pkg-low-power-target-tc = zeroes(0x4)
+                compatible = [clpc,t8027]
+                ca-client-cpu-work-dev-w-down = zeroes(0x4)
+                cpu-perf-cnt-filter-tc-up = zeroes(0x4)
+                cpu-efficiency-target = zeroes(0x4)
+                cpu-power-zone-target-offset-0 = zeroes(0x4)
+                cpu-power-limit-rm-2nd-core-0 = zeroes(0x4)
+                pkg-avg-therm-power-target-tc = zeroes(0x4)
+                cpu-power-limit-rm-2nd-core-1 = zeroes(0x4)
+                cpu-avg-limiter-target-tc = zeroes(0x4)
+                cpu-utilization-kp-up = zeroes(0x4)
+                dcs-device-indices = zeroes(0x4)
+                cpu-utilization-ki-up = zeroes(0x4)
+                cpu-idle-time-grace-period = zeroes(0x4)
+                ane-utilization-kp-up = zeroes(0x4)
+                pkg-power-zone-target-0 = zeroes(0x4)
+                ane-utilization-ki-up = zeroes(0x4)
+                ane-utilization-target = zeroes(0x4)
+                devices = zeroes(0x10)
+                cpu-sched-lat-nonui-ki-up = zeroes(0x4)
+                cpu-avg-limiter-kp = zeroes(0x4)
+                cpu-lowpeak-limiter-ki = zeroes(0x4)
+                cpu-efficiency-kp-up = zeroes(0x4)
+                cpu-sched-lat-ui-kp-up = zeroes(0x4)
+                audio-cpu-work-window = zeroes(0x4)
+                cpu-power-zone-target-0 = zeroes(0x4)
+                audio-cpu-work-high-floor = zeroes(0x4)
+                cpu-core-mask-raise-holdoff = zeroes(0x4)
+                cpu-avg-limiter-ki = zeroes(0x4)
+                device_type = zeroes(0x5)
+                cpu-utility-limiter-target = zeroes(0x4)
+                pkg-avg-limiter-input-tc = zeroes(0x4)
+                cpu-utility-limiter-enable = zeroes(0x4)
+                cpu-lowpeak-limiter-kp = zeroes(0x4)
+
+            }
+            soc-tuner {
+                device-set-4 = zeroes(0x4)
+                fb-caching = zeroes(0x4)
+                compatible = [soc-tuner,t8020]
+                device-set-5 = zeroes(0x4)
+                AAPL,phandle = 54
+                function-mcc_ctrl = zeroes(0x8)
+                #device-sets = zeroes(0x4)
+                device_type = zeroes(0xa)
+                device-set-0 = zeroes(0x10)
+                mcc-configs = zeroes(0x10)
+                soc-tuning = zeroes(0x4)
+                device-set-1 = zeroes(0x4)
+                device-set-2 = zeroes(0x4)
+                mcc-power-gating = zeroes(0x4)
+                device-set-3 = zeroes(0x18)
+
+            }
+            ppm {
+                AAPL,phandle = 55
+                compatible = [ppm,passthrough]
+                clients = zeroes(0x48)
+                client_powers = zeroes(0x110)
+                device_type = zeroes(0x4)
+                client_budgets = zeroes(0x110)
+
+            }
+        }
+        nco {
+            AAPL,phandle = 56
+            compatible = [nco,t8020, nco,s5l8960x]
+            pmgr-nco-page-size = zeroes(0x4)
+            clock-ids = [325, 326, 327, 328]
+            device_type = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003B044000
+    size = 0x0000000000014000]
+
+        }
+        wdt {
+            function-panic_halt_helper = zeroes(0x8)
+            wdt-version = zeroes(0x4)
+            compatible = [wdt,t8020, wdt,s5l8960x]
+            clock-ids = [4]
+            interrupt-parent = 50
+            function-panic_notify = zeroes(0x10)
+            interrupts = [237, 0]
+            reg = [Container: 
+    addr = 0x000000003D2B0000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000003D2B8020
+    size = 0x0000000000000004, Container: 
+    addr = 0x000000003D2B8008
+    size = 0x0000000000000004, Container: 
+    addr = 0x000000003D2B800C
+    size = 0x0000000000000004]
+            AAPL,phandle = 57
+            panic-save-flag-bit = zeroes(0x4)
+            device_type = zeroes(0x4)
+            function-panic_flush_helper = zeroes(0x8)
+            panic-forcepoweroff-flag-bit = zeroes(0x4)
+
+        }
+        gpio {
+            #interrupt-cells = 2
+            interrupt-controller = None
+            compatible = [gpio,t8020, gpio,s5l8960x]
+            interrupt-parent = 50
+            interrupts = [101, 102, 103, 104, 105, 106, 107]
+            #gpio-int-groups = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003C100000
+    size = 0x0000000000100000]
+            #gpio-pins = zeroes(0x4)
+            AAPL,phandle = 58
+            device_type = interrupt-controller
+            #address-cells = 0
+            role = zeroes(0x3)
+
+        }
+        mcc {
+            AAPL,phandle = 59
+            compatible = [mcc,t8027, mcc,t8020]
+            dcs_num_channels = zeroes(0x4)
+            dramcfg-data = zeroes(0x8)
+            config-data = zeroes(0xc8)
+            device_type = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000000100000
+    size = 0x0000000000080000, Container: 
+    addr = 0x0000000000000000
+    size = 0x0000000000100000, Container: 
+    addr = 0x0000000000200000
+    size = 0x0000000000200000]
+
+        }
+        error-handler {
+            interrupt-parent = 50
+            compatible = [error-handler,t8020]
+            AAPL,phandle = 60
+            interrupts = [111, 186]
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0xe)
+            reg = [Container: 
+    addr = 0x0000000000100000
+    size = 0x0000000000060000, Container: 
+    addr = 0x0000000000000000
+    size = 0x0000000000001000, Container: 
+    addr = 0x000000000001C000
+    size = 0x000000000000C000, Container: 
+    addr = 0x0000000000040000
+    size = 0x0000000000001000, Container: 
+    addr = 0x000000000005C000
+    size = 0x000000000000C000, Container: 
+    addr = 0x0000000000080000
+    size = 0x0000000000001000, Container: 
+    addr = 0x000000000009C000
+    size = 0x000000000000C000, Container: 
+    addr = 0x00000000000C0000
+    size = 0x0000000000001000, Container: 
+    addr = 0x00000000000DC000
+    size = 0x000000000000C000, Container: 
+    addr = 0x0000000041400000
+    size = 0x0000000000014000, Container: 
+    addr = 0x00000000413C0000
+    size = 0x0000000000004000]
+
+        }
+        pwm {
+            interrupt-parent = 50
+            compatible = [pwm,t8020, pwm,s5l8920x]
+            AAPL,phandle = 61
+            interrupts = [456]
+            clock-gates = [64]
+            device_type = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003500C000
+    size = 0x0000000000001000]
+
+        }
+        aes {
+            interrupt-parent = 50
+            compatible = [aes,s8000]
+            reg = [Container: 
+    addr = 0x0000000035008000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000003D2D0000
+    size = 0x0000000000004000]
+            interrupts = [455]
+            AAPL,phandle = 62
+            iommu-parent = zeroes(0x4)
+            clock-gates = [87]
+            wait-for = zeroes(0xd)
+            device_type = zeroes(0x4)
+            aes-version = zeroes(0x4)
+
+        }
+        aop {
+            compatible = [iop,ascwrap-v2]
+            iommu-parent = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [210, 209, 212, 211]
+            clock-gates = None
+            clock-ids = None
+            reg = [Container: 
+    addr = 0x000000004A400000
+    size = 0x0000000000020000, Container: 
+    addr = 0x000000004A050000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000004AE00000
+    size = 0x0000000000190000, Container: 
+    addr = 0x000000003D2B003C
+    size = 0x0000000000000008]
+            AAPL,phandle = 63
+            iop-version = zeroes(0x4)
+            device_type = zeroes(0x4)
+            function-pll_off_mode = zeroes(0x10)
+            power-gates = None
+            role = zeroes(0x4)
+
+            iop-aop-nub {
+                aop-target = zeroes(0x4)
+                has-dapf = zeroes(0x0)
+                compatible = [iop-nub,rtbuddy-v2]
+                coredump-enable = zeroes(0x4)
+                AAPL,phandle = 64
+                region-base = zeroes(0x8)
+                firmware-name = zeroes(0x8)
+                region-size = zeroes(0x8)
+                aop-fr-timebase = zeroes(0x4)
+                enable-doppler = zeroes(0x4)
+                watchdog-enable = zeroes(0x0)
+                disable-in-restore = zeroes(0x0)
+
+                accel {
+                    accel-offset-cal = << syscfg/AROC >>
+                    low-temp-accel-offset = << syscfg/LTAO >>
+                    device-usage-page = zeroes(0x4)
+                    AAPL,phandle = 65
+                    device_type = zeroes(0x6)
+                    accel-range-sensitivity-cal = << syscfg/ARSC >>
+                    device-usage = zeroes(0x4)
+                    accel-sensitivity-calibration = << syscfg/ASCl >>
+                    accel-nominal-extr-cal = << syscfg/ARXN >>
+                    accel-interrupt-calibration = << syscfg/AICl >>
+                    accel-orientation = << syscfg/ARot >>
+                    accel-range-intr-cal = << syscfg/ARNC >>
+                    accel-range-extr-cal = << syscfg/ARXC >>
+
+                }
+                gyro {
+                    gyro-interrupt-calibration = << syscfg/GICl >>
+                    device-usage-page = zeroes(0x4)
+                    AAPL,phandle = 66
+                    device_type = zeroes(0x5)
+                    gyro-range-extr-cal = << syscfg/GRXC >>
+                    device-usage = zeroes(0x4)
+                    gyro-nominal-extr-cal = << syscfg/GRXN >>
+                    gyro-range-intr-cal = << syscfg/GRNC >>
+                    gyro-range-sensitivity-cal = << syscfg/GRSC >>
+                    gyro-sensitivity-calibration = << syscfg/GSCl >>
+                    gyro-temp-table = << syscfg/GYTT >>
+                    gyro-orientation = << syscfg/GRot >>
+
+                }
+                pressure {
+                    AAPL,phandle = 67
+                    device-usage = zeroes(0x4)
+                    device_type = zeroes(0x9)
+                    pressure-offset-calibration = << syscfg/SPPO >>
+                    device-usage-page = zeroes(0x4)
+
+                }
+                aop-audio {
+                    compatible = [aop-audio]
+                    device_type = zeroes(0xa)
+                    AAPL,phandle = 68
+
+                }
+            }
+        }
+        dart-aop {
+            sids = zeroes(0x4)
+            clock-gates = None
+            AAPL,phandle = 69
+            bypass = zeroes(0x4)
+            instance = zeroes(0xc)
+            dart-options = zeroes(0x4)
+            interrupt-parent = 50
+            errata-30817686 = zeroes(0x0)
+            retention = zeroes(0x0)
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupts = [224]
+            diag-config = zeroes(0x4)
+            bypass-address = zeroes(0x10)
+            vm-base = zeroes(0x4)
+            vm-alignment = zeroes(0x4)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            power-gates = None
+            reg = [Container: 
+    addr = 0x000000004AC00000
+    size = 0x0000000000004000]
+            sid-mask-override = zeroes(0x4)
+
+            mapper-aop {
+                AAPL,phandle = 70
+                compatible = [iommu-mapper]
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        dapf-aop {
+            filter = zeroes(0xb0)
+            compatible = [dapf,t8020]
+            AAPL,phandle = 71
+            role = zeroes(0x4)
+            always-on = 1
+            device_type = zeroes(0x5)
+            reg = [Container: 
+    addr = 0x000000004AC04000
+    size = 0x0000000000001000]
+
+        }
+        aop-gpio {
+            #interrupt-cells = 2
+            interrupt-controller = None
+            compatible = [gpio,t8020, gpio,s5l8960x]
+            interrupt-parent = 50
+            interrupts = [196, 197, 198, 199, 200, 201, 202]
+            #gpio-int-groups = zeroes(0x4)
+            no-resume-restore = zeroes(0x4)
+            #gpio-pins = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000004A820000
+    size = 0x0000000000004000]
+            device_type = interrupt-controller
+            supported-int-groups = zeroes(0xc)
+            wake-events = zeroes(0x8)
+            wake-no-interrupt-group = zeroes(0x4)
+            #address-cells = 0
+            AAPL,phandle = 72
+            role = zeroes(0x4)
+
+        }
+        nub-gpio {
+            #interrupt-cells = 2
+            interrupt-controller = None
+            compatible = [gpio,t8015, gpio,s5l8960x]
+            interrupt-parent = 50
+            interrupts = [233, 234, 235, 226, 227, 228, 229]
+            #gpio-int-groups = zeroes(0x4)
+            no-resume-restore = zeroes(0x4)
+            #gpio-pins = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003D1F0000
+    size = 0x0000000000004000]
+            device_type = interrupt-controller
+            supported-int-groups = zeroes(0xc)
+            wake-events = zeroes(0x4)
+            wake-no-interrupt-group = zeroes(0x4)
+            #address-cells = 0
+            AAPL,phandle = 73
+            role = zeroes(0x4)
+
+        }
+        smc-gpio {
+            #interrupt-cells = 2
+            interrupt-controller = None
+            compatible = [gpio,t8015, gpio,s5l8960x]
+            interrupt-parent = 50
+            interrupts = [251, 252, 253, 254, 255, 256, 257]
+            #gpio-int-groups = zeroes(0x4)
+            no-resume-restore = zeroes(0x4)
+            #gpio-pins = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003E820000
+    size = 0x0000000000004000]
+            device_type = interrupt-controller
+            supported-int-groups = zeroes(0x8)
+            wake-events = zeroes(0x0)
+            AAPL,phandle = 74
+            #address-cells = 0
+            role = zeroes(0x4)
+
+        }
+        pmp {
+            compatible = [iop,ascwrap-v2]
+            iommu-parent = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [360, 359, 362, 361]
+            clock-gates = [137, 138]
+            clock-ids = None
+            reg = [Container: 
+    addr = 0x000000003BC00000
+    size = 0x0000000000060000, Container: 
+    addr = 0x000000003B850000
+    size = 0x0000000000200000, Container: 
+    addr = 0x000000003B500000
+    size = 0x0000000000040000, Container: 
+    addr = 0x0000000000020000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000000060000
+    size = 0x0000000000004000, Container: 
+    addr = 0x00000000000A0000
+    size = 0x0000000000004000, Container: 
+    addr = 0x00000000000E0000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000000154000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000000204000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000000244000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000000284000
+    size = 0x0000000000004000, Container: 
+    addr = 0x00000000002C4000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000000304000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000000344000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000000384000
+    size = 0x0000000000004000, Container: 
+    addr = 0x00000000003C4000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000000000000
+    size = 0x0000000000000000, Container: 
+    addr = 0x0000000000000000
+    size = 0x0000000000000000, Container: 
+    addr = 0x0000000010058000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000010158000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000010258000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000010358000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000010E20000
+    size = 0x0000000000060000, Container: 
+    addr = 0x0000000010E48000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000011058000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000011158000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000011258000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000011358000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000011E20000
+    size = 0x0000000000060000, Container: 
+    addr = 0x0000000011E48000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000003D100000
+    size = 0x0000000000014000, Container: 
+    addr = 0x000000003D128000
+    size = 0x0000000000030000, Container: 
+    addr = 0x000000003D180000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000081854000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000000000000
+    size = 0x0000000000000000, Container: 
+    addr = 0x0000000000170000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000003500C000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000003C100000
+    size = 0x0000000000004000]
+            AAPL,phandle = 75
+            iop-version = zeroes(0x4)
+            device_type = zeroes(0x4)
+            pio-reg-index = zeroes(0x4)
+            power-gates = [137, 138]
+            role = zeroes(0x4)
+
+            iop-pmp-nub {
+                energy-model-dram-configs = zeroes(0x200)
+                compatible = [iop-nub,rtbuddy-v2]
+                firmware-name = zeroes(0x9)
+                dram-capacity = zeroes(0x4)
+                sram-index = zeroes(0x4)
+                coredump-enable = zeroes(0x4)
+                region-size = zeroes(0x8)
+                region-base = zeroes(0x8)
+                redacted-property-8 = zeroes(0x4)
+                AAPL,phandle = 76
+
+            }
+        }
+        dart-pmp {
+            sid-mask-override = zeroes(0x4)
+            sids = zeroes(0x4)
+            vm-size = zeroes(0x4)
+            clock-gates = None
+            AAPL,phandle = 77
+            bypass = zeroes(0x4)
+            instance = zeroes(0xc)
+            dart-options = zeroes(0x4)
+            pio-vm-base = zeroes(0x4)
+            interrupt-parent = 50
+            errata-30817686 = zeroes(0x0)
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupts = [363]
+            diag-config = zeroes(0x4)
+            bypass-address = zeroes(0x10)
+            vm-alignment = zeroes(0x4)
+            pio-granularity = zeroes(0x4)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            power-gates = None
+            reg = [Container: 
+    addr = 0x000000003B300000
+    size = 0x0000000000004000]
+            pio-vm-size = zeroes(0x4)
+
+            mapper-pmp {
+                AAPL,phandle = 78
+                compatible = [iommu-mapper]
+                pio-range = zeroes(0x1e0)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        sep {
+            compatible = [iop,t8020, iop,t8015]
+            iommu-parent = zeroes(0x4)
+            interrupt-parent = 50
+            aarch64 = zeroes(0x0)
+            interrupts = [182, 181, 184, 183]
+            clock-gates = [148]
+            clock-ids = [364]
+            reg = [Container: 
+    addr = 0x0000000042400000
+    size = 0x0000000000010000]
+            iop-version = zeroes(0x4)
+            device_type = zeroes(0x4)
+            self-power-gate = zeroes(0x0)
+            sika-support = zeroes(0x4)
+            cpu-ctrl-filtered = zeroes(0x0)
+            AAPL,phandle = 79
+            power-gates = [148]
+            role = zeroes(0x4)
+
+            iop-sep-nub {
+                AAPL,phandle = 80
+                compatible = [iop-nub,sep]
+                function-wait_for_power_gate = zeroes(0x14)
+                rom-panic-bytes = zeroes(0x4)
+
+                Ocelot {
+                    AAPL,phandle = 81
+
+                }
+                xART {
+                    AAPL,phandle = 82
+
+                }
+            }
+        }
+        dart-sep {
+            bypass-address = zeroes(0x10)
+            bypass = zeroes(0x4)
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [187]
+            reg = [Container: 
+    addr = 0x0000000041280000
+    size = 0x0000000000004000]
+            AAPL,phandle = 83
+            errata-30817686 = zeroes(0x0)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            dart-options = zeroes(0x4)
+            sid-mask-override = zeroes(0x4)
+            diag-config = zeroes(0x4)
+            instance = zeroes(0xc)
+            retention = zeroes(0x0)
+            sids = zeroes(0x4)
+            vm-alignment = zeroes(0x4)
+
+            mapper-sep {
+                tail-padding = zeroes(0x4)
+                compatible = [iommu-mapper]
+                AAPL,phandle = 84
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        sio {
+            dump-ps-regs = zeroes(0x14)
+            map-range = zeroes(0x28)
+            compatible = [iop,ascwrap-v2]
+            clock-ids = [332, 333, 337]
+            interrupt-parent = 50
+            interrupts = [485, 484, 487, 486]
+            clock-gates = [240]
+            iommu-parent = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000036400000
+    size = 0x0000000000020000, Container: 
+    addr = 0x0000000036050000
+    size = 0x0000000000004000]
+            device-type = zeroes(0x3c)
+            iop-version = zeroes(0x4)
+            device_type = zeroes(0x4)
+            AAPL,phandle = 85
+            dmashim = zeroes(0x90)
+            power-gates = [240]
+            role = zeroes(0x4)
+
+            iop-sio-nub {
+                compatible = [iop-nub,rtbuddy-v2]
+                coredump-enable = zeroes(0x4)
+                no-firmware-service = zeroes(0x0)
+                redacted-property-3 = zeroes(0x4)
+                AAPL,phandle = 86
+
+                sio-dma {
+                    compatible = [sio-dma-controller]
+                    device_type = zeroes(0x8)
+                    AAPL,phandle = 87
+
+                }
+            }
+        }
+        dart-sio {
+            sids = zeroes(0x4)
+            vm-size = zeroes(0x4)
+            clock-gates = [176]
+            AAPL,phandle = 88
+            bypass = zeroes(0x4)
+            instance = zeroes(0xc)
+            dart-options = zeroes(0x4)
+            pio-vm-base = zeroes(0x4)
+            interrupt-parent = 50
+            errata-30817686 = zeroes(0x0)
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupts = [482]
+            diag-config = zeroes(0x4)
+            bypass-address = zeroes(0x10)
+            vm-base = zeroes(0x4)
+            vm-alignment = zeroes(0x4)
+            pio-granularity = zeroes(0x4)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            power-gates = [176]
+            reg = [Container: 
+    addr = 0x0000000035004000
+    size = 0x0000000000004000]
+            pio-vm-size = zeroes(0x4)
+
+            mapper-sio {
+                AAPL,phandle = 89
+                compatible = [iommu-mapper]
+                pio-range = zeroes(0x20)
+                allow-subpage-mapping = zeroes(0x0)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        ans {
+            nvme-interrupt-idx = zeroes(0x4)
+            iop-version = zeroes(0x4)
+            clock-gates = [142]
+            nvme-coastguard = zeroes(0x0)
+            AAPL,phandle = 90
+            power-budget-active = zeroes(0x38)
+            iommu-parent = zeroes(0x4)
+            namespaces = zeroes(0x48)
+            nand-debug = zeroes(0x8)
+            interrupt-parent = 50
+            s4e-bfh-params = zeroes(0x2c)
+            compatible = [iop,ascwrap-v2]
+            interrupts = [416, 415, 418, 417, 422]
+            clock-ids = [375, 374, 373]
+            bdr-af-table = zeroes(0xc)
+            auto-boot = zeroes(0x0)
+            role = zeroes(0x5)
+            low-latency-profile = zeroes(0xc)
+            thermal-throttling = zeroes(0x30)
+            device_type = zeroes(0x4)
+            power-gates = [142]
+            reg = [Container: 
+    addr = 0x0000000077400000
+    size = 0x000000000000C000, Container: 
+    addr = 0x0000000077050000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000007AD20044
+    size = 0x0000000000000004, Container: 
+    addr = 0x000000007ACC0000
+    size = 0x0000000000060000, Container: 
+    addr = 0x0000000079000000
+    size = 0x0000000000018000, Container: 
+    addr = 0x000000007AB90000
+    size = 0x0000000000008000, Container: 
+    addr = 0x000000007AD47C00
+    size = 0x0000000000000400, Container: 
+    addr = 0x000000007AD60000
+    size = 0x0000000000008000, Container: 
+    addr = 0x000000007AD70000
+    size = 0x0000000000008000]
+
+            iop-ans-nub {
+                AAPL,phandle = 91
+                compatible = [iop-nub,rtbuddy-v2]
+                no-shutdown = zeroes(0x0)
+                region-base = zeroes(0x8)
+                region-size = zeroes(0x8)
+                power-managed = zeroes(0x4)
+
+            }
+        }
+        sart-ans {
+            sart-version = zeroes(0x4)
+            compatible = [sart,t8020]
+            AAPL,phandle = 92
+            device_type = zeroes(0x5)
+            reg = [Container: 
+    addr = 0x000000007AC50000
+    size = 0x0000000000008000]
+
+        }
+        smc {
+            compatible = [iop,ascwrap-v2]
+            clock-ids = None
+            interrupt-parent = 50
+            interrupts = [261, 260, 263, 262]
+            clock-gates = None
+            reg = [Container: 
+    addr = 0x000000003E400000
+    size = 0x0000000000020000, Container: 
+    addr = 0x000000003E050000
+    size = 0x0000000000004000]
+            AAPL,phandle = 93
+            iop-version = zeroes(0x4)
+            device_type = zeroes(0x4)
+            role = zeroes(0x4)
+            power-gates = None
+
+            iop-smc-nub {
+                pre-loaded = zeroes(0x4)
+                quiesced = zeroes(0x0)
+                compatible = [iop-nub,rtbuddy-v2]
+                coredump-enable = zeroes(0x4)
+                AAPL,phandle = 94
+                region-base = zeroes(0x8)
+                firmware-name = zeroes(0x9)
+                no-shutdown = zeroes(0x4)
+                region-size = zeroes(0x8)
+                watchdog-enable = zeroes(0x0)
+                coredump-active-only = zeroes(0x0)
+                redacted-property-12 = zeroes(0x4)
+
+                smc-pmu {
+                    #address-cells = 0
+                    event_name-bit12 = zeroes(0x5)
+                    AAPL,phandle = 95
+                    event_name-bit10 = zeroes(0x5)
+                    event_name-bit48 = zeroes(0x4)
+                    event_name-btn1 = zeroes(0x5)
+                    event_name-bit44 = zeroes(0xa)
+                    has_lid_open_sensor = zeroes(0x4)
+                    event_name-gpio6 = zeroes(0xa)
+                    event_name-bit42 = zeroes(0xb)
+                    event_name-bit17 = zeroes(0x6)
+                    event_name-bit8 = zeroes(0x4)
+                    event_name-bit40 = zeroes(0x9)
+                    event_name-gpio2 = zeroes(0x5)
+                    event_name-bit13 = zeroes(0xa)
+                    compatible = [smc-pmu]
+                    interrupt-controller = None
+                    event_name-bit11 = zeroes(0x11)
+                    #interrupt-cells = 1
+                    event_name-bit1 = zeroes(0x7)
+                    event_name-bit9 = zeroes(0x5)
+                    event_name-bit21 = zeroes(0x8)
+                    wled-control = zeroes(0x4)
+                    event_name-bit43 = zeroes(0xa)
+                    event_name-bit18 = zeroes(0x9)
+                    device_type = interrupt-controller
+                    event_name-bit41 = zeroes(0x9)
+                    event_name-gpio14 = zeroes(0x8)
+                    function-pmu_button = zeroes(0x8)
+
+                }
+            }
+        }
+        uart0 {
+            compatible = [uart-1,samsung]
+            clock-ids = [335, 4]
+            interrupt-parent = 50
+            interrupts = [435]
+            reg = [Container: 
+    addr = 0x0000000035200000
+    size = 0x0000000000004000]
+            clock-gates = [78]
+            AAPL,phandle = 96
+            device_type = zeroes(0x5)
+            no-flow-control = zeroes(0x0)
+            function-tx = zeroes(0x10)
+            uart-version = zeroes(0x4)
+            boot-console = zeroes(0x0)
+
+            debug-console {
+                AAPL,phandle = 97
+
+            }
+        }
+        wlan {
+            module-instance = zeroes(0x9)
+            compatible = [wlan-pcie-uart,bcm4355, wlan-pcie-uart,bcm]
+            built-in = zeroes(0x4)
+            interrupt-parent = 58
+            interrupts = [192, 2]
+            wifi-calibration-msf = << syscfg/WCAL >>
+            AAPL,phandle = 98
+            device_type = zeroes(0x5)
+            amfm-managed-port-control = zeroes(0x0)
+            wlan.hw.feature-flags.set = zeroes(0x4)
+            local-mac-address = zeroes(0x28)
+            wifi-antenna-sku-info = << syscfg/WSKU >>
+
+        }
+        uart2 {
+            compatible = [uart-1,samsung]
+            clock-ids = [335, 4]
+            interrupt-parent = 50
+            interrupts = [437]
+            dma-channels = zeroes(0x40)
+            clock-gates = [80]
+            reg = [Container: 
+    addr = 0x0000000035208000
+    size = 0x0000000000004000]
+            AAPL,phandle = 99
+            device_type = zeroes(0x5)
+            function-rts = zeroes(0x10)
+            function-tx = zeroes(0x10)
+            dma-types = zeroes(0x8)
+            dma-parent = zeroes(0x4)
+            uart-version = zeroes(0x4)
+
+            wlan-debug {
+                wlan.uart.baudrate = zeroes(0x4)
+                device_type = zeroes(0xb)
+                AAPL,phandle = 100
+
+            }
+        }
+        dockchannel-uart {
+            reg = [Container: 
+    addr = 0x000000003D128000
+    size = 0x0000000000010000, Container: 
+    addr = 0x000000003D10C000
+    size = 0x0000000000001000]
+            AAPL,phandle = 101
+            max-aop-clk = zeroes(0x4)
+            device_type = zeroes(0xc)
+            enable-sw-drain = zeroes(0x4)
+
+        }
+        mt-bt-timestamp-sync {
+            compatible = [timestamp-sync]
+            function-timestamp_sync = zeroes(0x10)
+            device_type = zeroes(0xf)
+            AAPL,phandle = 102
+
+        }
+        dart-usb0 {
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [501]
+            clock-gates = [177]
+            reg = [Container: 
+    addr = 0x000000005D024000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000005D028000
+    size = 0x0000000000004000]
+            errata-30817686 = zeroes(0x0)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            AAPL,phandle = 103
+            dart-options = zeroes(0x4)
+            diag-config = zeroes(0x4)
+            instance = zeroes(0x18)
+            power-gates = [177]
+            sids = zeroes(0x4)
+            vm-alignment = zeroes(0x4)
+
+            mapper-usb-device0 {
+                AAPL,phandle = 104
+                compatible = [iommu-mapper]
+                allow-subpage-mapping = zeroes(0x0)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+            mapper-usb-drd0 {
+                AAPL,phandle = 105
+                compatible = [iommu-mapper]
+                allow-subpage-mapping = zeroes(0x0)
+                device_type = zeroes(0xc)
+                reg = 3
+
+            }
+        }
+        dart-usb1 {
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [513]
+            clock-gates = [178]
+            reg = [Container: 
+    addr = 0x000000005D424000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000005D428000
+    size = 0x0000000000004000]
+            errata-30817686 = zeroes(0x0)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            AAPL,phandle = 106
+            dart-options = zeroes(0x4)
+            diag-config = zeroes(0x4)
+            instance = zeroes(0x18)
+            power-gates = [178]
+            sids = zeroes(0x4)
+            vm-alignment = zeroes(0x4)
+
+            mapper-usb-device1 {
+                AAPL,phandle = 107
+                compatible = [iommu-mapper]
+                allow-subpage-mapping = zeroes(0x0)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+            mapper-usb-drd1 {
+                AAPL,phandle = 108
+                compatible = [iommu-mapper]
+                allow-subpage-mapping = zeroes(0x0)
+                device_type = zeroes(0xc)
+                reg = 3
+
+            }
+        }
+        i2c0 {
+            gpio-iic_scl = zeroes(0xc)
+            compatible = [i2c,t8020, i2c,s5l8940x, iic,soft]
+            gpio-iic_sda = zeroes(0xc)
+            interrupt-parent = 50
+            interrupts = [457]
+            clock-gates = [65]
+            clock-ids = [4]
+            #address-cels = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000035010000
+    size = 0x0000000000001000]
+            device_type = i2c
+            #size-cells = 3
+            AAPL,phandle = 109
+            function-device_reset = zeroes(0xc)
+
+            hpm0 {
+                compatible = [usbc,cd3217]
+                interrupt-parent = 58
+                interrupts = [211, 1]
+                function-mux_flip_front = zeroes(0x10)
+                rid = zeroes(0x4)
+                dock = zeroes(0x4)
+                reg = zeroes(0x10)
+                hpm-class-type = zeroes(0x4)
+                AAPL,phandle = 110
+                usbc-flash-update = zeroes(0x4)
+                displayport-tx = zeroes(0x4)
+
+            }
+            hpm1 {
+                compatible = [usbc,cd3217]
+                interrupt-parent = 58
+                interrupts = [213, 1]
+                dock = zeroes(0x4)
+                rid = zeroes(0x4)
+                reg = zeroes(0x10)
+                AAPL,phandle = 111
+                hpm-class-type = zeroes(0x4)
+                function-mux_flip_back = zeroes(0x10)
+                usbc-flash-update = zeroes(0x4)
+                displayport-tx = zeroes(0x4)
+                usbc-fw-personality = zeroes(0x7)
+
+            }
+        }
+        i2c1 {
+            gpio-iic_scl = zeroes(0xc)
+            compatible = [i2c,t8020, i2c,s5l8940x, iic,soft]
+            gpio-iic_sda = zeroes(0xc)
+            interrupt-parent = 50
+            interrupts = [458]
+            clock-gates = [66]
+            clock-ids = [4]
+            #address-cels = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000035014000
+    size = 0x0000000000001000]
+            device_type = i2c
+            #size-cells = 3
+            AAPL,phandle = 112
+            function-device_reset = zeroes(0xc)
+
+            audio-tas5770L-spkr-woofer-l {
+                private = zeroes(0x2)
+                samplerate-subset = zeroes(0x10)
+                compatible = [audio-control,tas5770]
+                iis-power-provider = zeroes(0x4)
+                interrupt-parent = 58
+                interrupts = [210, 1]
+                reg = zeroes(0x10)
+                speaker-config = zeroes(0x4)
+                AAPL,phandle = 113
+                device_type = zeroes(0xe)
+                iboot-audio-volume = zeroes(0x0)
+                function-reset = zeroes(0x10)
+                samplerate-default = zeroes(0x8)
+
+            }
+        }
+        i2c2 {
+            gpio-iic_scl = zeroes(0xc)
+            compatible = [i2c,t8020, i2c,s5l8940x, iic,soft]
+            gpio-iic_sda = zeroes(0xc)
+            interrupt-parent = 50
+            interrupts = [459]
+            clock-gates = [67]
+            clock-ids = [4]
+            #address-cels = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000035018000
+    size = 0x0000000000001000]
+            device_type = i2c
+            #size-cells = 3
+            AAPL,phandle = 114
+            function-device_reset = zeroes(0xc)
+
+            audio-codec-output {
+                private = zeroes(0x2)
+                samplerate-default = zeroes(0x8)
+                samplerate-subset = zeroes(0x10)
+                compatible = [audio-control,cs42l83]
+                iis-power-provider = zeroes(0x4)
+                interrupt-parent = 58
+                interrupts = [73, 1]
+                PowerOffAtSleep = zeroes(0x4)
+                function-codecinput_master = zeroes(0xc)
+                enable-ringsense = zeroes(0x0)
+                mic-config = zeroes(0x8)
+                device_type = zeroes(0xe)
+                function-reset = zeroes(0x10)
+                reg = zeroes(0x10)
+                ringsense-inverted = zeroes(0x0)
+                AAPL,phandle = 115
+                bits-per-sample-subset = zeroes(0x4)
+                function-codecinput_active = zeroes(0xc)
+
+            }
+        }
+        i2c3 {
+            gpio-iic_scl = zeroes(0xc)
+            compatible = [i2c,t8020, i2c,s5l8940x, iic,soft]
+            gpio-iic_sda = zeroes(0xc)
+            interrupt-parent = 50
+            interrupts = [460]
+            clock-gates = [68]
+            clock-ids = [4]
+            #address-cels = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003501C000
+    size = 0x0000000000001000]
+            device_type = i2c
+            #size-cells = 3
+            AAPL,phandle = 116
+            function-device_reset = zeroes(0xc)
+
+        }
+        spmi {
+            #interrupt-cells = 1
+            interrupt-controller = None
+            compatible = [spmi,t8015]
+            #num-fault-irqs = zeroes(0x4)
+            interrupt-parent = zeroes(0xc)
+            interrupts = [192, 239, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 208, 209, 210, 211, 212, 213, 214, 216, 217, 218, 219, 220, 221, 222, 223]
+            queue-reset = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003D180700
+    size = 0x0000000000000100, Container: 
+    addr = 0x000000003D180D00
+    size = 0x0000000000000100, Container: 
+    addr = 0x000000003D180014
+    size = 0x0000000000000004]
+            reg-vers = zeroes(0x4)
+            AAPL,phandle = 117
+            device_type = interrupt-controller
+            queue-depth = zeroes(0x8)
+            #address-cells = 0
+
+            spmi-pmu {
+                info-fault_name-4 = zeroes(0x5)
+                info-fault_log = zeroes(0x8)
+                info-fault_name-12 = zeroes(0xa)
+                info-fault_shadow = zeroes(0x8)
+                info-has_aapf = zeroes(0x4)
+                info-rtc_alarm_ctrl = zeroes(0x4)
+                info-fault_name-5 = zeroes(0x8)
+                info-rtc_alarm_event = zeroes(0x4)
+                info-scrpad_socd = zeroes(0x8)
+                info-fault_name-18 = zeroes(0xf)
+                upo-shutdown-delay = zeroes(0x4)
+                interrupt-parent = 117
+                info-fault_name-6 = zeroes(0x7)
+                info-fault_name-13 = zeroes(0xa)
+                interrupts = [2]
+                info-rtc_alarm_ctrl_en_mask = zeroes(0x4)
+                is-primary = zeroes(0x4)
+                info-fault_name-7 = zeroes(0x6)
+                info-fault_name-19 = zeroes(0x8)
+                info-rtc = zeroes(0x4)
+                info-fault_name-8 = zeroes(0x9)
+                info-fault_name-14 = zeroes(0x9)
+                info-rtc_irq_mask_offset = zeroes(0x4)
+                info-fault_name-9 = zeroes(0x8)
+                AAPL,phandle = 118
+                info-scrpad = zeroes(0x8)
+                info-rtc_alarm_monitor_mask = zeroes(0x4)
+                info-fault_name-15 = zeroes(0x8)
+                info-fault_name-0 = zeroes(0xa)
+                info-rtc_alarm_offset = zeroes(0x4)
+                info-fault_name-10 = zeroes(0x9)
+                device_type = zeroes(0x9)
+                compatible = [pmu,spmi, pmu,d2483]
+                info-fault_name-1 = zeroes(0xa)
+                info-has_slpsmc = zeroes(0x4)
+                info-pm_setting = zeroes(0x4)
+                info-rtc_alarm_mask = zeroes(0x4)
+                info-fault_name-16 = zeroes(0xf)
+                info-fault_name-2 = zeroes(0x4)
+                info-leg_scrpad = zeroes(0x4)
+                info-fault_name-11 = zeroes(0xa)
+                reg = zeroes(0x18)
+                function-suspend_helper = zeroes(0x8)
+                info-fault_name-3 = zeroes(0x4)
+                info-fault_name-17 = zeroes(0xf)
+                info-id = zeroes(0x8)
+                function-external_standby = zeroes(0xc)
+
+            }
+        }
+        spmi-soc1 {
+            #interrupt-cells = 1
+            interrupt-controller = None
+            compatible = [spmi,t8015]
+            #num-fault-irqs = zeroes(0x4)
+            interrupt-parent = zeroes(0xc)
+            interrupts = [192, 368, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 208, 209, 210, 211, 212, 213, 214, 216, 217, 218, 219, 220, 221, 222, 223]
+            queue-reset = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003B3C0400
+    size = 0x0000000000000100, Container: 
+    addr = 0x000000003B3C0D00
+    size = 0x0000000000000100, Container: 
+    addr = 0x000000003B3C0008
+    size = 0x0000000000000004]
+            reg-vers = zeroes(0x4)
+            AAPL,phandle = 119
+            device_type = interrupt-controller
+            queue-depth = zeroes(0x8)
+            #address-cells = 0
+            losesPowerInSleep = zeroes(0x4)
+
+            spmi-apollo {
+                compatible = [pmu,d2537]
+                info-fault_name-3 = zeroes(0x4)
+                interrupt-parent = 119
+                info-id = zeroes(0x8)
+                info-fault_log = zeroes(0x8)
+                info-fault_name-14 = zeroes(0xc)
+                info-fault_name-2 = zeroes(0x4)
+                info-fault_name-7 = zeroes(0x6)
+                info-fault_name-1 = zeroes(0xa)
+                function-suspend_helper = zeroes(0x8)
+                device_type = zeroes(0xc)
+                info-leg_scrpad = zeroes(0x4)
+                info-fault_name-0 = zeroes(0xa)
+                interrupts = [2]
+                reg = zeroes(0x18)
+                AAPL,phandle = 120
+                info-fault_name-4 = zeroes(0x5)
+
+            }
+        }
+        ext-dp-phy0 {
+            reg = [Container: 
+    addr = 0x0000000032580000
+    size = 0x0000000000001000]
+            compatible = [displayport-phy,t8027, lpdp-phy,t8027]
+            AAPL,phandle = 121
+            device_type = zeroes(0xb)
+            pll-fcal-bypass-code = zeroes(0x4)
+
+        }
+        ext-displayport0 {
+            phy = zeroes(0x4)
+            embedded = zeroes(0x4)
+            clock-gates = [129, 97]
+            AAPL,phandle = 122
+            pre_configured = zeroes(0x4)
+            vid-clk-frequency = zeroes(0x4)
+            primary_display = zeroes(0x4)
+            hdcp_fuse_mask = zeroes(0x4)
+            function-device_reset = zeroes(0xc)
+            interrupt-parent = 50
+            function-device_reset_dpa = zeroes(0xc)
+            compatible = [displayport,t8027]
+            interrupts = [338]
+            dma-channels = zeroes(0x20)
+            hdcp-channel = zeroes(0x4)
+            audio = zeroes(0x4)
+            hdcp-parent = zeroes(0x4)
+            function-vidclk_frequency = zeroes(0xc)
+            dma-parent = zeroes(0x4)
+            device_type = zeroes(0x10)
+            power-gates = [129, 97]
+            reg = [Container: 
+    addr = 0x0000000032500000
+    size = 0x0000000000005000]
+
+        }
+        dispext0 {
+            video-tx = zeroes(0x4)
+            clock-gates = [211]
+            dot-pitch = zeroes(0x4)
+            AAPL,phandle = 123
+            apt-supported = zeroes(0x4)
+            external = zeroes(0x4)
+            display-default-color = zeroes(0x4)
+            function-bw_req_interrupt0 = zeroes(0x14)
+            display-timing-info = zeroes(0x20)
+            iommu-parent = zeroes(0x8)
+            clcdclk_frequency = zeroes(0xc)
+            interrupt-parent = 50
+            compatible = [dispext0,t8027]
+            clock-ids = [352, 350]
+            interrupts = [334, 340, 331, 332, 333, 335, 330, 341, 342]
+            external-normal-mode = zeroes(0x4)
+            framebuffer-height = zeroes(0x4)
+            framebuffer-width = zeroes(0x4)
+            device_type = zeroes(0x16)
+            external-pipe = zeroes(0x4)
+            power-gates = [211]
+            reg = [Container: 
+    addr = 0x0000000032000000
+    size = 0x00000000002F0000, Container: 
+    addr = 0x0000000032708000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000032721000
+    size = 0x0000000000001000, Container: 
+    addr = 0x000000003B0B8000
+    size = 0x0000000000001000, Container: 
+    addr = 0x000000003BC04840
+    size = 0x0000000000001000, Container: 
+    addr = 0x000000003BC2C000
+    size = 0x0000000000001000]
+
+        }
+        dart-dispext0 {
+            clock-gates = [180]
+            AAPL,phandle = 124
+            bypass = zeroes(0x4)
+            instance = zeroes(0x18)
+            dart-options = zeroes(0x4)
+            interrupt-parent = 50
+            errata-30817686 = zeroes(0x0)
+            compatible = [dart,t8020]
+            uncacheable-page-tables = zeroes(0x0)
+            page-size = zeroes(0x4)
+            interrupts = [336]
+            diag-config = zeroes(0x4)
+            bypass-address = zeroes(0x10)
+            smmu-clock-gating = zeroes(0x0)
+            vm-alignment = zeroes(0x4)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            power-gates = [180]
+            reg = [Container: 
+    addr = 0x0000000032704000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000032700000
+    size = 0x0000000000004000]
+            sids = zeroes(0x4)
+
+            mapper-dispext0 {
+                tail-padding = zeroes(0x4)
+                compatible = [iommu-mapper]
+                AAPL,phandle = 125
+                iomd-cache-ttl = zeroes(0x4)
+                iomd-cache-size = zeroes(0x4)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+            mapper-dispext0-piodma {
+                tail-padding = zeroes(0x4)
+                compatible = [iommu-mapper]
+                AAPL,phandle = 126
+                iomd-cache-ttl = zeroes(0x4)
+                iomd-cache-size = zeroes(0x4)
+                device_type = zeroes(0xc)
+                reg = 4
+
+            }
+        }
+        lpdp-phy0 {
+            AAPL,phandle = 127
+            compatible = [displayport-phy,t8027, lpdp-phy,t8027]
+            link-calibration-type = zeroes(0xc)
+            link-calibration-data = zeroes(0x8)
+            device_type = zeroes(0x9)
+            reg = [Container: 
+    addr = 0x0000000030580000
+    size = 0x0000000000001000]
+
+        }
+        displayport0 {
+            phy = zeroes(0x4)
+            embedded = zeroes(0x4)
+            clock-gates = [123, 96]
+            AAPL,phandle = 128
+            pre_configured = zeroes(0x4)
+            vid-clk-frequency = zeroes(0x4)
+            max_link_rate = zeroes(0x4)
+            primary_display = zeroes(0x4)
+            hdcp_fuse_mask = zeroes(0x4)
+            min_lane_count = zeroes(0x4)
+            default_power_state = zeroes(0x4)
+            hdmi_cec_enabled = zeroes(0x4)
+            min_link_rate = zeroes(0x4)
+            function-device_reset = zeroes(0xc)
+            interrupt-parent = 50
+            function-device_reset_dpa = zeroes(0xc)
+            compatible = [displayport,t8027]
+            interrupts = [321]
+            dma-channels = zeroes(0x20)
+            hdcp-channel = zeroes(0x4)
+            audio = zeroes(0x4)
+            hdcp-parent = zeroes(0x4)
+            function-vidclk_frequency = zeroes(0xc)
+            dma-parent = zeroes(0x4)
+            device_type = zeroes(0xc)
+            power-gates = [123, 96]
+            reg = [Container: 
+    addr = 0x0000000030500000
+    size = 0x0000000000005000]
+
+        }
+        disp0 {
+            clock-gates = [210, 241, 242, 243]
+            dot-pitch = zeroes(0x4)
+            AAPL,phandle = 129
+            apt-supported = zeroes(0x4)
+            external = zeroes(0x4)
+            display-default-color = zeroes(0x4)
+            function-bw_req_interrupt0 = zeroes(0x14)
+            display-timing-info = zeroes(0x20)
+            iommu-parent = zeroes(0x8)
+            clcdclk_frequency = zeroes(0xc)
+            interrupt-parent = 50
+            compatible = [disp0,t8027]
+            clock-ids = [350, 347]
+            interrupts = [317, 323, 314, 315, 316, 318, 313, 324, 325]
+            external-normal-mode = zeroes(0x4)
+            function-bw_req_interrupt1 = zeroes(0x14)
+            framebuffer-height = zeroes(0x4)
+            framebuffer-width = zeroes(0x4)
+            device_type = zeroes(0x12)
+            power-gates = [210, 241, 242, 243]
+            reg = [Container: 
+    addr = 0x0000000030000000
+    size = 0x00000000002F0000, Container: 
+    addr = 0x0000000030708000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000030721000
+    size = 0x0000000000001000, Container: 
+    addr = 0x000000003B0B8000
+    size = 0x0000000000001000, Container: 
+    addr = 0x000000003BC04840
+    size = 0x0000000000001000, Container: 
+    addr = 0x000000003BC2C000
+    size = 0x0000000000001000]
+            video-tx = zeroes(0x4)
+
+        }
+        dart-disp0 {
+            clock-gates = [179]
+            AAPL,phandle = 130
+            bypass = zeroes(0x4)
+            instance = zeroes(0x18)
+            dart-options = zeroes(0x4)
+            interrupt-parent = 50
+            errata-30817686 = zeroes(0x0)
+            compatible = [dart,t8020]
+            uncacheable-page-tables = zeroes(0x0)
+            page-size = zeroes(0x4)
+            interrupts = [319]
+            diag-config = zeroes(0x4)
+            bypass-address = zeroes(0x10)
+            smmu-clock-gating = zeroes(0x0)
+            vm-alignment = zeroes(0x4)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            power-gates = [179]
+            reg = [Container: 
+    addr = 0x0000000030704000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000030700000
+    size = 0x0000000000004000]
+            sids = zeroes(0x4)
+
+            mapper-disp0 {
+                tail-padding = zeroes(0x4)
+                compatible = [iommu-mapper]
+                AAPL,phandle = 131
+                iomd-cache-ttl = zeroes(0x4)
+                iomd-cache-size = zeroes(0x4)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+            mapper-disp0-piodma {
+                tail-padding = zeroes(0x4)
+                compatible = [iommu-mapper]
+                AAPL,phandle = 132
+                iomd-cache-ttl = zeroes(0x4)
+                iomd-cache-size = zeroes(0x4)
+                device_type = zeroes(0xc)
+                reg = 4
+
+            }
+        }
+        scaler0 {
+            hardware-version = 8
+            compatible = [scaler,t8020, scaler,s5l8960x]
+            iommu-parent = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [429, 431]
+            clock-gates = [214, 136]
+            clock-ids = [355]
+            reg = [Container: 
+    addr = 0x0000000063000000
+    size = 0x0000000000020000, Container: 
+    addr = 0x0000000063210000
+    size = 0x0000000000004000]
+            AAPL,phandle = 133
+            device_type = zeroes(0x7)
+            power-gates = [214, 136]
+            coprovider-group = zeroes(0x7)
+
+        }
+        dart-scaler {
+            vm-size = zeroes(0x4)
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [430]
+            clock-gates = [183]
+            reg = [Container: 
+    addr = 0x0000000063200000
+    size = 0x0000000000004000]
+            errata-30817686 = zeroes(0x0)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            AAPL,phandle = 134
+            dart-options = zeroes(0x4)
+            diag-config = zeroes(0x4)
+            instance = zeroes(0xc)
+            power-gates = [183]
+            sids = zeroes(0x4)
+            vm-alignment = zeroes(0x4)
+
+            mapper-scaler {
+                tail-padding = zeroes(0x4)
+                compatible = [iommu-mapper]
+                AAPL,phandle = 135
+                iomd-cache-ttl = zeroes(0x4)
+                iomd-cache-size = zeroes(0x4)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        jpeg0 {
+            compatible = [jpeg,t8020, jpeg,s5l8920x]
+            iommu-parent = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [423]
+            hw-type = zeroes(0x6)
+            clock-gates = [212, 194, 204]
+            clock-ids = [353, 354]
+            reg = [Container: 
+    addr = 0x0000000065000000
+    size = 0x0000000000004000]
+            device_type = zeroes(0x5)
+            AAPL,phandle = 136
+            power-gates = [212, 194, 204]
+            coprovider-group = zeroes(0x5)
+
+        }
+        dart-jpeg0 {
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [424]
+            clock-gates = [181]
+            reg = [Container: 
+    addr = 0x0000000065004000
+    size = 0x0000000000004000]
+            errata-30817686 = zeroes(0x0)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            AAPL,phandle = 137
+            dart-options = zeroes(0x4)
+            diag-config = zeroes(0x4)
+            instance = zeroes(0xc)
+            power-gates = [181]
+            sids = zeroes(0x4)
+            vm-alignment = zeroes(0x4)
+
+            mapper-jpeg0 {
+                tail-padding = zeroes(0x4)
+                compatible = [iommu-mapper]
+                AAPL,phandle = 138
+                dead-mappings = zeroes(0x10)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        jpeg1 {
+            compatible = [jpeg,t8020, jpeg,s5l8920x]
+            iommu-parent = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [426]
+            hw-type = zeroes(0x6)
+            clock-gates = [213, 194, 204]
+            clock-ids = [353, 354]
+            reg = [Container: 
+    addr = 0x0000000065008000
+    size = 0x0000000000004000]
+            device_type = zeroes(0x5)
+            AAPL,phandle = 139
+            power-gates = [213, 194, 204]
+            coprovider-group = zeroes(0x5)
+
+        }
+        dart-jpeg1 {
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [427]
+            clock-gates = [182]
+            reg = [Container: 
+    addr = 0x000000006500C000
+    size = 0x0000000000004000]
+            errata-30817686 = zeroes(0x0)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            AAPL,phandle = 140
+            dart-options = zeroes(0x4)
+            diag-config = zeroes(0x4)
+            instance = zeroes(0xc)
+            power-gates = [182]
+            sids = zeroes(0x4)
+            vm-alignment = zeroes(0x4)
+
+            mapper-jpeg1 {
+                tail-padding = zeroes(0x4)
+                compatible = [iommu-mapper]
+                AAPL,phandle = 141
+                dead-mappings = zeroes(0x10)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        ave {
+            interrupt-parent = 50
+            compatible = [ave,t8020]
+            AAPL,phandle = 142
+            interrupts = [395, 389, 388, 391, 390]
+            iommu-parent = zeroes(0x4)
+            clock-gates = [220, 193, 246, 161, 162, 163, 164, 160, 206]
+            power-gates = [220, 193, 246, 161, 162, 163, 164, 160, 206]
+            clock-ids = [346]
+            device_type = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000067100000
+    size = 0x0000000000300000, Container: 
+    addr = 0x0000000067800000
+    size = 0x000000000045C000, Container: 
+    addr = 0x0000000067050000
+    size = 0x0000000000001000, Container: 
+    addr = 0x000000003B088000
+    size = 0x0000000000004000]
+
+        }
+        dart-ave {
+            clock-gates = [185]
+            AAPL,phandle = 143
+            bypass = zeroes(0x4)
+            instance = zeroes(0x24)
+            dart-options = zeroes(0x4)
+            interrupt-parent = 50
+            errata-30817686 = zeroes(0x0)
+            compatible = [dart,t8020]
+            uncacheable-page-tables = zeroes(0x0)
+            page-size = zeroes(0x4)
+            interrupts = [392]
+            diag-config = zeroes(0x4)
+            bypass-address = zeroes(0x10)
+            vm-base = zeroes(0x4)
+            smmu-clock-gating = zeroes(0x0)
+            vm-alignment = zeroes(0x4)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            power-gates = [185]
+            reg = [Container: 
+    addr = 0x0000000067030000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000067040000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000067020000
+    size = 0x0000000000004000]
+            sids = zeroes(0x4)
+
+            mapper-ave {
+                tail-padding = zeroes(0x4)
+                compatible = [iommu-mapper]
+                AAPL,phandle = 144
+                iomd-cache-ttl = zeroes(0x4)
+                iomd-cache-size = zeroes(0x4)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        avd {
+            compatible = [avd,t8020]
+            iommu-parent = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [376, 377]
+            clock-gates = [221, 195, 205]
+            clock-ids = [345]
+            reg = [Container: 
+    addr = 0x0000000068000000
+    size = 0x0000000002000000]
+            AAPL,phandle = 145
+            device_type = zeroes(0x4)
+            avd-version = zeroes(0x4)
+            function-avd_reset = zeroes(0xc)
+            h264-playback-level = zeroes(0x4)
+            power-gates = [221, 195, 205]
+
+        }
+        dart-avd {
+            bypass-address = zeroes(0x10)
+            bypass = zeroes(0x4)
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [383]
+            clock-gates = [186]
+            reg = [Container: 
+    addr = 0x0000000069010000
+    size = 0x0000000000004000]
+            errata-30817686 = zeroes(0x0)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            AAPL,phandle = 146
+            dart-options = zeroes(0x4)
+            diag-config = zeroes(0x4)
+            instance = zeroes(0xc)
+            power-gates = [186]
+            sids = zeroes(0x4)
+            vm-alignment = zeroes(0x4)
+
+            mapper-avd {
+                tail-padding = zeroes(0x4)
+                compatible = [iommu-mapper]
+                AAPL,phandle = 147
+                iomd-cache-ttl = zeroes(0x4)
+                iomd-cache-size = zeroes(0x4)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        ane {
+            ane-type = zeroes(0x4)
+            compatible = [ane,t8020]
+            iommu-parent = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [293]
+            clock-gates = [222]
+            clock-ids = [318, 319, 320, 321]
+            reg = [Container: 
+    addr = 0x0000000080000000
+    size = 0x0000000001F00000, Container: 
+    addr = 0x000000003B080000
+    size = 0x0000000000080000]
+            AAPL,phandle = 148
+            device_type = zeroes(0x4)
+            power-gates = [222]
+
+        }
+        dart-ane {
+            sids = zeroes(0x4)
+            vm-size = zeroes(0x4)
+            clock-gates = [187]
+            AAPL,phandle = 149
+            bypass = zeroes(0x4)
+            instance = zeroes(0x24)
+            dart-options = zeroes(0x4)
+            pio-vm-base = zeroes(0x4)
+            interrupt-parent = 50
+            errata-30817686 = zeroes(0x0)
+            compatible = [dart,t8020]
+            interrupts = [294]
+            page-size = zeroes(0x4)
+            diag-config = zeroes(0x4)
+            manual-availability = zeroes(0x4)
+            bypass-address = zeroes(0x10)
+            vm-base = zeroes(0x4)
+            vm-alignment = zeroes(0x4)
+            pio-granularity = zeroes(0x4)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            power-gates = [187]
+            reg = [Container: 
+    addr = 0x0000000081800000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000081810000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000081820000
+    size = 0x0000000000004000]
+            pio-vm-size = zeroes(0x4)
+
+            mapper-ane {
+                tail-padding = zeroes(0x4)
+                compatible = [iommu-mapper]
+                pio-range = zeroes(0x20)
+                iomd-cache-ttl = zeroes(0x4)
+                AAPL,phandle = 150
+                iomd-cache-size = zeroes(0x4)
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        sgx {
+            gpu-avg-power-kp = zeroes(0x4)
+            gpu-num-perf-states = zeroes(0x4)
+            perf-states = zeroes(0x80)
+            gpu-perf-tgt-utilization = zeroes(0x4)
+            gpu-pwr-integral-min-clamp = zeroes(0x4)
+            gpu-pwr-filter-time-constant = zeroes(0x4)
+            interrupt-parent = 50
+            gpu-pwr-integral-gain = zeroes(0x4)
+            gpu-avg-power-target-filter-tc = zeroes(0x4)
+            interrupts = [398, 399, 400, 401, 410]
+            has-kf = zeroes(0x4)
+            gpu-perf-filter-drop-threshold = zeroes(0x4)
+            gpu-avg-power-min-duty-cycle = zeroes(0x4)
+            gpu-power-sample-period = zeroes(0x4)
+            gpu-pwr-perf-scale0 = zeroes(0x4)
+            gpu-avg-power-filter-tc-ms = zeroes(0x4)
+            gpu-perf-integral-gain = zeroes(0x4)
+            clock-gates = [217, 245]
+            gpu-perf-integral-min-clamp = zeroes(0x4)
+            gpu-perf-filter-time-constant2 = zeroes(0x4)
+            gpu-pwr-min-duty-cycle = zeroes(0x4)
+            meta-sw-interrupt = zeroes(0x14)
+            perf-state-count = zeroes(0x4)
+            procedural-antialiasing = zeroes(0x0)
+            AAPL,phandle = 151
+            opengl-standard = zeroes(0x4)
+            power-gates = [217, 245]
+            gpu-device-max-power = zeroes(0x4)
+            gpu-pwr-perf-scale1 = zeroes(0x4)
+            clock-ids = [315]
+            gfx-qos = zeroes(0x8)
+            device_type = zeroes(0x4)
+            gpu-perf-integral-gain2 = zeroes(0x4)
+            gpu-perf-proportional-gain2 = zeroes(0x4)
+            compatible = [gpu,t8027]
+            metal-standard = zeroes(0x4)
+            product-dram = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000004000000
+    size = 0x0000000000100000, Container: 
+    addr = 0x0000000004D00000
+    size = 0x0000000000020000]
+            gpu-avg-power-ki-only = zeroes(0x4)
+            gpu-pwr-proportional-gain = zeroes(0x4)
+            gpu-perf-filter-time-constant = zeroes(0x4)
+            gpu-perf-proportional-gain = zeroes(0x4)
+
+        }
+        gfx-asc {
+            compatible = [iop,ascwrap-v2]
+            clock-ids = [315]
+            interrupt-parent = 50
+            interrupts = [407, 406, 409, 408]
+            clock-gates = [218]
+            reg = [Container: 
+    addr = 0x0000000006400000
+    size = 0x0000000000020000, Container: 
+    addr = 0x0000000006050000
+    size = 0x0000000000000008]
+            AAPL,phandle = 152
+            iop-version = zeroes(0x4)
+            device_type = zeroes(0x8)
+            role = zeroes(0x4)
+            power-gates = [218]
+
+            iop-gfx-nub {
+                AAPL,phandle = 153
+                compatible = [iop-nub,rtbuddy-v2]
+                firmware-name = zeroes(0x4)
+                coredump-enable = zeroes(0x4)
+                no-firmware-service = zeroes(0x0)
+                power-managed = zeroes(0x5)
+
+            }
+        }
+        mca-switch {
+            reg = [Container: 
+    addr = 0x0000000038400000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000038300000
+    size = 0x0000000000030000, Container: 
+    addr = 0x000000003B0400B4
+    size = 0x0000000000000018]
+            compatible = [mca-switch,t8027]
+            numClusters = zeroes(0x4)
+            regStride = zeroes(0xc)
+            AAPL,phandle = 154
+            clock-gates = [90, 91, 92, 93, 94, 95]
+            device_type = zeroes(0xb)
+            mca-identity = zeroes(0x4)
+
+        }
+        mca0 {
+            mca-identity = zeroes(0x4)
+            compatible = [mcaCluster,t8027]
+            sio_mca-version = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [449]
+            reg = [Container: 
+    addr = 0x0000000038400000
+    size = 0x0000000000000800, Container: 
+    addr = 0x0000000038300000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000038304000
+    size = 0x0000000000004000]
+            AAPL,phandle = 155
+            device_type = zeroes(0x4)
+            mca_dma-version = zeroes(0x4)
+            #size-cells = 12
+            function-switch_config = zeroes(0xc)
+            #address-cells = 0
+
+            mca0a {
+                mclk-config = zeroes(0x8)
+                mca-identity = zeroes(0x4)
+                compatible = [mca,t8027]
+                AAPL,phandle = 156
+                function-i2s_route = zeroes(0x14)
+                dma-channels = zeroes(0x80)
+                syncGen-config = zeroes(0x10)
+                device_type = zeroes(0x4)
+                dma-parent = zeroes(0x4)
+                external-power-provider = zeroes(0x4)
+                function-i2s_route0 = zeroes(0x14)
+
+                audio-loopback {
+                    reg = zeroes(0x24)
+                    compatible = [audio-data,audio-loopback]
+                    AAPL,phandle = 157
+                    data-sources = zeroes(0x1d)
+                    device_type = zeroes(0xb)
+                    private = zeroes(0x2)
+
+                }
+            }
+        }
+        mca1 {
+            mca-identity = zeroes(0x4)
+            compatible = [mcaCluster,t8027]
+            sio_mca-version = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [450]
+            reg = [Container: 
+    addr = 0x0000000038400800
+    size = 0x0000000000000800, Container: 
+    addr = 0x0000000038308000
+    size = 0x0000000000004000, Container: 
+    addr = 0x000000003830C000
+    size = 0x0000000000004000]
+            AAPL,phandle = 158
+            device_type = zeroes(0x4)
+            mca_dma-version = zeroes(0x4)
+            #size-cells = 12
+            function-switch_config = zeroes(0xc)
+            #address-cells = 0
+
+            mca1a {
+                mclk-config = zeroes(0x8)
+                mca-identity = zeroes(0x4)
+                compatible = [mca,t8027]
+                function-mclk_frequency = zeroes(0xc)
+                AAPL,phandle = 159
+                function-i2s_route = zeroes(0x14)
+                dma-channels = zeroes(0x80)
+                device_type = zeroes(0x4)
+                dma-parent = zeroes(0x4)
+                external-power-provider = zeroes(0x4)
+                function-i2s_route0 = zeroes(0x14)
+
+                audio-tas5770L-spkr-woofer-l {
+                    AAPL,phandle = 160
+                    compatible = [audio-data,tas5770]
+                    device_type = zeroes(0xb)
+                    reg = zeroes(0x24)
+
+                }
+            }
+        }
+        apcie {
+            power-gates = [215, 140, 60]
+            reg = [Container: 
+    addr = 0x0000000610000000
+    size = 0x0000000001000000, Container: 
+    addr = 0x0000000600000000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000600080000
+    size = 0x000000000001C000, Container: 
+    addr = 0x00000006000C0000
+    size = 0x000000000001C000, Container: 
+    addr = 0x000000060C000000
+    size = 0x0000000000008000, Container: 
+    addr = 0x000000003D2BC000
+    size = 0x0000000000001000, Container: 
+    addr = 0x0000000601000000
+    size = 0x0000000000008000, Container: 
+    addr = 0x000000060008C000
+    size = 0x0000000000004000, Container: 
+    addr = 0x00000006000CC000
+    size = 0x0000000000008000, Container: 
+    addr = 0x0000000602000000
+    size = 0x0000000000008000, Container: 
+    addr = 0x0000000600090000
+    size = 0x0000000000004000, Container: 
+    addr = 0x00000006000D0000
+    size = 0x0000000000008000, Container: 
+    addr = 0x0000000603000000
+    size = 0x0000000000008000, Container: 
+    addr = 0x0000000600094000
+    size = 0x0000000000004000, Container: 
+    addr = 0x00000006000D4000
+    size = 0x0000000000008000, Container: 
+    addr = 0x0000000604000000
+    size = 0x0000000000008000, Container: 
+    addr = 0x0000000600098000
+    size = 0x0000000000004000, Container: 
+    addr = 0x00000006000D8000
+    size = 0x0000000000008000]
+            clock-gates = [215, 140, 60]
+            #address-cells = 3
+            AAPL,phandle = 161
+            msi-vector-offset = zeroes(0x4)
+            pci-aer-correctable = zeroes(0x4)
+            bus-range = zeroes(0x8)
+            lane-cfg = zeroes(0x4)
+            function-debug_gpio = zeroes(0x10)
+            interrupt-parent = 50
+            dev-range = zeroes(0x8)
+            compatible = [apcie,t8027]
+            interrupts = [532, 535, 538, 541]
+            msi-address = zeroes(0x8)
+            pci-aer-uncorrectable = zeroes(0x4)
+            ranges = [Container: 
+    bus_addr = ListContainer: 
+        0x43000000
+        0x20000000
+        0x00000006
+    parent_addr = 0x0000000620000000
+    size = 0x00000001A0000000, Container: 
+    bus_addr = ListContainer: 
+        0x02000000
+        0x40000000
+        0x00000000
+    parent_addr = 0x0000000640000000
+    size = 0x0000000040000000]
+            #ports = zeroes(0x4)
+            link-state-power = zeroes(0x10)
+            device_type = pci
+            #size-cells = 2
+            msi-parent-controller = zeroes(0x4)
+            #msi-vectors = zeroes(0x4)
+
+            pci-bridge0 {
+                manual-enable = zeroes(0x0)
+                function-dart_force_active = zeroes(0x8)
+                default-apcie-options = zeroes(0x4)
+                built-in = zeroes(0x0)
+                manual-enable-s2r = zeroes(0x0)
+                msi-vector-base = zeroes(0x4)
+                AAPL,unit-string = zeroes(0x9)
+                t-refclk-to-perst = zeroes(0x4)
+                AAPL,phandle = 162
+                function-device_wake = zeroes(0x10)
+                #size-cells = 0
+                function-clkreq = zeroes(0x10)
+                maximum-link-speed = zeroes(0x4)
+                #address-cells = 1
+                function-perst = zeroes(0x10)
+                pci-l1pm-control = zeroes(0x8)
+                apcie-port = zeroes(0x4)
+                #msi-vectors = zeroes(0x4)
+
+                wlan {
+                    pci-l1pm-control = zeroes(0x8)
+                    compatible = [wlan-pcie,bcm4355, wlan-pcie,bcm]
+                    AAPL,unit-string = zeroes(0x9)
+                    pci-aspm-default = zeroes(0x4)
+                    pci-max-latency = zeroes(0x4)
+                    AAPL,phandle = 163
+                    iommu-parent = zeroes(0x4)
+                    #address-cells = 1
+                    #size-cells = 0
+                    device_type = zeroes(0xc)
+
+                }
+                bluetooth-pcie {
+                    pci-max-latency = zeroes(0x4)
+                    compatible = [wlan-pcie,bcm4355, wlan-pcie,bcm]
+                    AAPL,unit-string = zeroes(0x9)
+                    pci-aspm-default = zeroes(0x4)
+                    AAPL,phandle = 164
+                    iommu-parent = zeroes(0x4)
+                    #address-cells = 1
+                    #size-cells = 0
+                    device_type = zeroes(0xc)
+
+                }
+            }
+            pci-bridge1 {
+                function-dart_force_active = zeroes(0x8)
+                default-apcie-options = zeroes(0x4)
+                msi-vector-base = zeroes(0x4)
+                t-refclk-to-perst = zeroes(0x4)
+                AAPL,phandle = 165
+                AAPL,unit-string = zeroes(0x9)
+                maximum-link-speed = zeroes(0x4)
+                #size-cells = 0
+                function-clkreq = zeroes(0x10)
+                #address-cells = 1
+                function-perst = zeroes(0x10)
+                apcie-port = zeroes(0x4)
+                #msi-vectors = zeroes(0x4)
+
+                lan0 {
+                    pci-aspm-default = zeroes(0x4)
+                    AAPL,unit-string = zeroes(0x9)
+                    AAPL,phandle = 166
+                    built-in = zeroes(0x4)
+                    iommu-parent = zeroes(0x4)
+                    #address-cells = 1
+                    #size-cells = 0
+                    local-mac-address = zeroes(0x27)
+                    device_type = zeroes(0x5)
+
+                }
+            }
+            pci-bridge2 {
+                function-dart_force_active = zeroes(0x8)
+                default-apcie-options = zeroes(0x4)
+                msi-vector-base = zeroes(0x4)
+                t-refclk-to-perst = zeroes(0x4)
+                AAPL,phandle = 167
+                AAPL,unit-string = zeroes(0x9)
+                maximum-link-speed = zeroes(0x4)
+                #size-cells = 0
+                function-clkreq = zeroes(0x10)
+                #address-cells = 1
+                function-perst = zeroes(0x10)
+                apcie-port = zeroes(0x4)
+                #msi-vectors = zeroes(0x4)
+
+                pcie-xhci {
+                    built-in = zeroes(0x0)
+                    iommu-parent = zeroes(0x4)
+                    usb-port-current-wake-limit = zeroes(0x4)
+                    AAPL,unit-string = zeroes(0x9)
+                    AAPL,phandle = 168
+                    usb-controller-sleep-pwr-supply = zeroes(0x4)
+                    device_type = zeroes(0xc)
+                    #size-cells = 0
+                    #address-cells = 1
+                    usb-port-current-sleep-limit = zeroes(0x4)
+                    bus-number = zeroes(0x4)
+                    usb-controller-wake-pwr-supply = zeroes(0x4)
+
+                }
+            }
+        }
+        dart-apcie0 {
+            manual-availability = zeroes(0x4)
+            compatible = [dart,t8020]
+            page-size = zeroes(0x4)
+            interrupt-parent = 50
+            interrupts = [533]
+            reg = [Container: 
+    addr = 0x0000000601008000
+    size = 0x0000000000004000]
+            vm-offset = zeroes(0x8)
+            errata-30817686 = zeroes(0x0)
+            error-reflector = zeroes(0x8)
+            device_type = zeroes(0x5)
+            AAPL,phandle = 169
+            dart-options = zeroes(0x4)
+            sid-mask-override = zeroes(0x4)
+            diag-config = zeroes(0x4)
+            instance = zeroes(0xc)
+            sids = zeroes(0x4)
+            vm-base = zeroes(0x4)
+            vm-size = zeroes(0x4)
+
+            mapper-apcie0 {
+                AAPL,phandle = 170
+                compatible = [iommu-mapper]
+                device_type = zeroes(0xc)
+                reg = 0
+
+            }
+        }
+        sochot0 {
+            skip-trip-temp-config = zeroes(0x4)
+            skip-assert-count-config = zeroes(0x4)
+            compatible = [sochot,s5l8955x]
+            interrupt-parent = 50
+            interrupts = [80]
+            reg = [Container: 
+    addr = 0x000000003B0C4000
+    size = 0x0000000000001000, Container: 
+    addr = 0x000000003B2A8000
+    size = 0x0000000000011000, Container: 
+    addr = 0x0000000011ED2000
+    size = 0x00000000000B0000, Container: 
+    addr = 0x000000003D2BC000
+    size = 0x0000000000004000, Container: 
+    addr = 0x0000000010E34000
+    size = 0x0000000000001000]
+            AAPL,phandle = 171
+            sochot_ctl = zeroes(0x4)
+            device_type = zeroes(0x7)
+            failsafe_en_ctrl = zeroes(0x4)
+            failsafe_ctrl = zeroes(0x4)
+            temp_sensor_sochot_debug_hack = zeroes(0x4)
+            use_int = zeroes(0x4)
+            location-name = zeroes(0xc)
+            failsafe_en_ctrl_offset = zeroes(0x4)
+
+        }
+        sochot1 {
+            deassert_count_0 = zeroes(0x4)
+            failsafe_ctrl = zeroes(0x4)
+            trip_temp_0 = zeroes(0x4)
+            trip_temp_1 = zeroes(0x4)
+            AAPL,phandle = 172
+            location-name = zeroes(0xc)
+            assert_count_0 = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            deassert_count_1 = zeroes(0x4)
+            compatible = [sochot,s5l8955x]
+            sochot_temp1 = zeroes(0x4)
+            sochot_temp0 = zeroes(0x4)
+            assert-count-value-0 = zeroes(0x4)
+            sochot_ctl = zeroes(0x4)
+            assert-count-value-1 = zeroes(0x4)
+            use_int = zeroes(0x4)
+            device_type = zeroes(0x7)
+            assert_count_1 = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000010E30000
+    size = 0x0000000000001000]
+
+        }
+        sochot2 {
+            deassert_count_0 = zeroes(0x4)
+            failsafe_ctrl = zeroes(0x4)
+            trip_temp_0 = zeroes(0x4)
+            trip_temp_1 = zeroes(0x4)
+            AAPL,phandle = 173
+            location-name = zeroes(0xc)
+            assert_count_0 = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            deassert_count_1 = zeroes(0x4)
+            compatible = [sochot,s5l8955x]
+            sochot_temp1 = zeroes(0x4)
+            sochot_temp0 = zeroes(0x4)
+            assert-count-value-0 = zeroes(0x4)
+            sochot_ctl = zeroes(0x4)
+            assert-count-value-1 = zeroes(0x4)
+            use_int = zeroes(0x4)
+            device_type = zeroes(0x7)
+            assert_count_1 = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000011EC0100
+    size = 0x0000000000010000]
+
+        }
+        tempsensor0 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 174
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x1a)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [8]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003B288000
+    size = 0x0000000000034000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor1 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 175
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x1a)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [10]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003B288000
+    size = 0x0000000000034000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor2 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 176
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x1a)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [12]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003B288000
+    size = 0x0000000000034000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor3 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 177
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x1a)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [14]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003B288000
+    size = 0x0000000000034000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor4 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 178
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x1a)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [312]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x000000003B288000
+    size = 0x0000000000034000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor5 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 179
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x13)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [31]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000011E30000
+    size = 0x00000000000B0000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor6 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 180
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x12)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [33]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000011E30000
+    size = 0x00000000000B0000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor7 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 181
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x12)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [35]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000011E30000
+    size = 0x00000000000B0000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor8 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 182
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x12)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [37]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000011E30000
+    size = 0x00000000000B0000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor9 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 183
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x12)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [39]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000011E30000
+    size = 0x00000000000B0000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor10 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 184
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x12)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [41]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000011E30000
+    size = 0x00000000000B0000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor11 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 185
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x12)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [43]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000011E30000
+    size = 0x00000000000B0000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor12 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 186
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x12)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [45]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000011E30000
+    size = 0x00000000000B0000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        tempsensor13 {
+            sensor-offset-CTL2 = zeroes(0x4)
+            location-id = zeroes(0x4)
+            AAPL,phandle = 187
+            alarm1-temp = zeroes(0x4)
+            invokes-sochot = zeroes(0x4)
+            location-name = zeroes(0x12)
+            alarm0-temp = zeroes(0x4)
+            sensor-AvgMax = zeroes(0x4)
+            sensor-offset-CTL1 = zeroes(0x4)
+            sensor-offset-readSum = zeroes(0x4)
+            sensor-offset-status = zeroes(0x4)
+            reg-64-bit = zeroes(0x4)
+            sensor-accuracy = zeroes(0x4)
+            sensor-offset-readBK = zeroes(0x4)
+            interrupt-parent = 50
+            sensor-offset-alarm0 = zeroes(0x4)
+            sensor-offset-readCnt = zeroes(0x4)
+            compatible = [tempsensor,t8027]
+            interrupts = [47]
+            sensor-offset-alarm1 = zeroes(0x4)
+            sensor-offset-alarm2 = zeroes(0x4)
+            sensor-offset-alarm3 = zeroes(0x4)
+            sensor-offset-readBK1 = zeroes(0x4)
+            device_type = zeroes(0xb)
+            sensor-offset-CTL0-set = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000010E30000
+    size = 0x0000000000008000]
+            sensor-offset-CTL0-clr = zeroes(0x4)
+
+        }
+        dietempctl0 {
+            loop2-control = zeroes(0x4)
+            loop2-kp = zeroes(0x4)
+            compatible = [dietempctl,t8027]
+            loop2-sensor-set = zeroes(0x10)
+            AAPL,phandle = 188
+            loop0-sensor-set = zeroes(0x4)
+            loop0-ki = zeroes(0x4)
+            loop-interval = zeroes(0x4)
+            device_type = zeroes(0xb)
+            loop1-ki = zeroes(0x4)
+            loop0-kp = zeroes(0x4)
+            loop2-ki = zeroes(0x4)
+            loop1-sensor-set = zeroes(0x24)
+            loop-count = zeroes(0x4)
+            loop1-kp = zeroes(0x4)
+            loop1-control = zeroes(0x4)
+            loop0-control = zeroes(0x4)
+
+        }
+        vtempctl0 {
+            compatible = [vtempctl,t8027]
+            device_type = zeroes(0x9)
+            AAPL,phandle = 189
+
+        }
+        cpu-debug-interface {
+            stop_clocks = zeroes(0x50)
+            trace_halt = zeroes(0x50)
+            AAPL,phandle = 190
+            enable_alt_trace = zeroes(0x2f0)
+            enable_trace = zeroes(0x2d0)
+            enable_stop_clocks = zeroes(0xc0)
+            cpu_halt = zeroes(0x50)
+            device_type = zeroes(0x14)
+            light-em-up = zeroes(0x180)
+
+        }
+        aft {
+            AAPL,phandle = 191
+            compatible = [aft,t8020]
+            device_type = zeroes(0x4)
+            reg = [Container: 
+    addr = 0x0000000000144000
+    size = 0x0000000000004000]
+
+        }
+    }
+    buttons {
+        press-count-tracking = zeroes(0x4)
+        compatible = [buttons]
+        press-count-double-timeout = zeroes(0x4)
+        panic-reset-mask = zeroes(0x5)
+        AAPL,phandle = 192
+        device_type = zeroes(0x8)
+        button-names = zeroes(0x5)
+        panic-reset-timeout = zeroes(0x4)
+        platform-type-consumer = zeroes(0x4)
+        press-count-triple-timeout = zeroes(0x4)
+        function-button_hold = zeroes(0xc)
+
+    }
+    dockP {
+        AAPL,phandle = 193
+        compatible = [dock,usb-c]
+        acc_bm3-current-limit = zeroes(0x4)
+        primary-port-id = zeroes(0x4)
+        device_type = zeroes(0x5)
+        ph-override = zeroes(0x4)
+
+    }
+    dockS {
+        AAPL,phandle = 194
+        compatible = [dock,usb-c]
+        acc_bm3-current-limit = zeroes(0x4)
+        primary-port-id = zeroes(0x4)
+        device_type = zeroes(0x5)
+        ph-override = zeroes(0x4)
+
+    }
+    sacm {
+        compatible = [sacm,1]
+        AAPL,phandle = 195
+
+    }
+    defaults {
+        kern.io_throttle_period_tier3 = zeroes(0x4)
+        entangle-nonce = zeroes(0x0)
+        panic-reset-type = zeroes(0x4)
+        aes-service-publish-timeout = zeroes(0x4)
+        kern.vm_compressor = zeroes(0x4)
+        kern.io_throttle_window_tier3 = zeroes(0x4)
+        content-protect = zeroes(0x0)
+        data-journaling = zeroes(0x0)
+        pmap-io-ranges = zeroes(0x348)
+        pmap-max-asids = zeroes(0x4)
+        sep-secure-storage-version = zeroes(0x4)
+        l2-ecc-correctable-panic = zeroes(0x4)
+        no-effaceable-storage = zeroes(0x0)
+        AAPL,phandle = 196
+        kern.thread_group_extra_bytes = zeroes(0x4)
+        cpx-encryption-mode = zeroes(0x4)
+
+    }
+    product {
+        sandman-support = zeroes(0x4)
+        display-mirroring = zeroes(0x4)
+        upgradeable-memory = zeroes(0x4)
+        ui-pip = zeroes(0x0)
+        wifi-chipset = zeroes(0x5)
+        assistant = zeroes(0x4)
+        lockdown-certtype = zeroes(0x4)
+        product-name = zeroes(0x5)
+        hearingaid-audio-equalization = zeroes(0x4)
+        RF-exposure-separation-distance = zeroes(0x4)
+        mobiledevice-min-ver = zeroes(0x5)
+        product-id = zeroes(0x14)
+        product-description = zeroes(0x5)
+        product-soc-name = zeroes(0x12)
+        panel-serial-number = << syscfg/LCM# >>
+        allow-32bit-apps = zeroes(0x4)
+        low-power-wallet-mode = zeroes(0x4)
+        builtin-mics = zeroes(0x4)
+        compatible-device-fallback = zeroes(0x8)
+        external-hdr = zeroes(0x0)
+        device-perf-memory-class = zeroes(0x4)
+        display-corner-radius = zeroes(0x8)
+        artwork-scale-factor = zeroes(0x4)
+        ui-background-quality = zeroes(0x4)
+        hearingaid-low-energy-audio = zeroes(0x4)
+        public-key-accelerator = zeroes(0x4)
+        artwork-device-idiom = zeroes(0x4)
+        device-color-policy = zeroes(0x4)
+        graphics-featureset-class = zeroes(0x7)
+        AAPL,phandle = 197
+        compatible-app-variant = zeroes(0xe)
+        artwork-dynamic-displaymode = zeroes(0x2)
+        bluetooth-le = zeroes(0x4)
+        iap2-protocol-supported = zeroes(0x4)
+        ptp-large-files = zeroes(0x4)
+        udid-version = zeroes(0x4)
+        offline-dictation = zeroes(0x4)
+        cover-glass = << syscfg/CGSp >>
+        ui-weather-quality = zeroes(0x4)
+        graphics-featureset-fallbacks = zeroes(0x2d)
+        dictation = zeroes(0x4)
+        itunes-min-ver = zeroes(0x4)
+        artwork-display-gamut = zeroes(0x3)
+        display-backlight-compensation = << syscfg/DBCl >>
+        single-stage-boot = zeroes(0x4)
+        thin-bezel = zeroes(0x4)
+        mobiledevice-beta-min-ver = zeroes(0xb)
+        artwork-device-subtype = zeroes(0x4)
+        primary-calibration-matrix = zeroes(0x28)
+        usb-c-smc-pwr = zeroes(0x0)
+        side-button-location = zeroes(0x14)
+        display-temp-compensation = << syscfg/DTCl >>
+
+        camera {
+            rear-slowmo = zeroes(0x4)
+            rear-max-video-zoom = zeroes(0x4)
+            pipelined-stillimage-capability = zeroes(0x4)
+            rear-hdr-on = zeroes(0x4)
+            post-effects = zeroes(0x4)
+            rear-burst-image-duration = zeroes(0x4)
+            front-hdr-on = zeroes(0x4)
+            rear-hdr = zeroes(0x4)
+            front-burst = zeroes(0x4)
+            video-cap = zeroes(0x4)
+            rear-max-video-frame_rate = zeroes(0x4)
+            auto-focus = zeroes(0x4)
+            AAPL,phandle = 198
+            rear-max-video-fps-720p = zeroes(0x4)
+            live-photo-capture = zeroes(0x4)
+            front-auto-hdr = zeroes(0x4)
+            rear-max-video-fps-4k = zeroes(0x4)
+            front-max-video-zoom = zeroes(0x4)
+            front-flash-capability = zeroes(0x4)
+            rear-max-slomo-video-fps-1080p = zeroes(0x4)
+            front-max-video-fps-720p = zeroes(0x4)
+            panorama = zeroes(0x4)
+            front-max-video-fps-1080p = zeroes(0x4)
+            rear-max-slomo-video-fps-720p = zeroes(0x4)
+            front-burst-image-duration = zeroes(0x4)
+            rear-burst = zeroes(0x4)
+            rear-max-video-fps-1080p = zeroes(0x4)
+            rear-auto-hdr = zeroes(0x4)
+            flash = zeroes(0x4)
+            front-hdr = zeroes(0x4)
+
+        }
+        facetime {
+            tnr-mode-back = zeroes(0x4)
+            decoding = zeroes(0x30)
+            AAPL,phandle = 199
+            tnr-mode-front = zeroes(0x4)
+            pref-decoding = zeroes(0x8)
+            bitrate-wifi = zeroes(0x4)
+            encoding = zeroes(0x38)
+
+        }
+        maps {
+            AAPL,phandle = 200
+            adaptive-ui = zeroes(0x0)
+            3d-imagery = zeroes(0x4)
+            3d-maps = zeroes(0x4)
+
+        }
+        audio {
+            usb-uses-audio-clock = zeroes(0x4)
+            mach-time-audio-alignment = zeroes(0x4)
+            acoustic-id = zeroes(0x4)
+            mach-time-audio-max-drift = zeroes(0x4)
+            AAPL,phandle = 201
+
+        }
+    }
+    filesystems {
+        AAPL,phandle = 202
+
+        fstab {
+            AAPL,phandle = 203
+            max_fs_entries = zeroes(0x4)
+            os_env_type = zeroes(0x4)
+
+            xart-vol {
+                vol.fs_mntopts = zeroes(0x16)
+                vol.fs_type = zeroes(0x3)
+                vol.fs_role = zeroes(0x4)
+                vol.fs_name = zeroes(0x5)
+                vol.fs_file = zeroes(0xf)
+                vol.fs_passno = zeroes(0x4)
+                vol.fs_mntorder = zeroes(0x4)
+                AAPL,phandle = 204
+
+            }
+            system-vol {
+                vol.fs_mntopts = zeroes(0x0)
+                vol.fs_type = zeroes(0x3)
+                vol.fs_role = zeroes(0x4)
+                vol.fs_name = zeroes(0x7)
+                vol.fs_file = zeroes(0x2)
+                vol.fs_passno = zeroes(0x4)
+                vol.fs_mntorder = zeroes(0x4)
+                AAPL,phandle = 205
+
+            }
+            preboot-vol {
+                vol.fs_mntopts = zeroes(0x16)
+                vol.fs_type = zeroes(0x3)
+                vol.fs_role = zeroes(0x4)
+                vol.fs_name = zeroes(0x8)
+                vol.fs_file = zeroes(0x11)
+                vol.fs_passno = zeroes(0x4)
+                vol.fs_mntorder = zeroes(0x4)
+                AAPL,phandle = 206
+
+            }
+            data-vol {
+                vol.fs_mntopts = zeroes(0xd)
+                vol.fs_type = zeroes(0x3)
+                vol.fs_role = zeroes(0x4)
+                vol.fs_name = zeroes(0x5)
+                vol.fs_file = zeroes(0xd)
+                vol.fs_passno = zeroes(0x4)
+                vol.fs_mntorder = zeroes(0x4)
+                AAPL,phandle = 207
+
+            }
+            update-vol {
+                vol.fs_mntopts = zeroes(0x16)
+                vol.fs_type = zeroes(0x3)
+                vol.fs_role = zeroes(0x4)
+                vol.fs_name = zeroes(0x7)
+                vol.fs_file = zeroes(0x22)
+                vol.fs_passno = zeroes(0x4)
+                vol.fs_mntorder = zeroes(0x4)
+                AAPL,phandle = 208
+
+            }
+            hardware-vol {
+                vol.fs_mntopts = zeroes(0x16)
+                vol.fs_type = zeroes(0x3)
+                vol.fs_role = zeroes(0x4)
+                vol.fs_name = zeroes(0x9)
+                vol.fs_file = zeroes(0x16)
+                vol.fs_passno = zeroes(0x4)
+                vol.fs_mntorder = zeroes(0x4)
+                AAPL,phandle = 209
+
+            }
+        }
+        fstab-ephemeral-recovery-data {
+            AAPL,phandle = 210
+            max_fs_entries = zeroes(0x4)
+            os_env_type = zeroes(0x4)
+
+            ephemeral-recovery-data-vol {
+                AAPL,phandle = 211
+                vol.fs_mntopts = zeroes(0x30)
+                vol.fs_type = zeroes(0x3)
+                vol.fs_name = zeroes(0x5)
+                vol.fs_ephemeral = zeroes(0x0)
+                vol.fs_file = zeroes(0xd)
+                vol.fs_mntorder = zeroes(0x4)
+                vol.fs_passno = zeroes(0x4)
+
+            }
+        }
+        fstab-ephemeral-diag-data {
+            AAPL,phandle = 212
+            max_fs_entries = zeroes(0x4)
+            os_env_type = zeroes(0x4)
+
+            ephemeral-diag-data-vol {
+                AAPL,phandle = 213
+                vol.fs_mntopts = zeroes(0x31)
+                vol.fs_type = zeroes(0x3)
+                vol.fs_name = zeroes(0x5)
+                vol.fs_ephemeral = zeroes(0x0)
+                vol.fs_file = zeroes(0xd)
+                vol.fs_mntorder = zeroes(0x4)
+                vol.fs_passno = zeroes(0x4)
+
+            }
+            update-vol {
+                vol.fs_mntopts = zeroes(0x16)
+                vol.fs_type = zeroes(0x3)
+                vol.fs_role = zeroes(0x4)
+                vol.fs_name = zeroes(0x7)
+                vol.fs_file = zeroes(0x22)
+                vol.fs_passno = zeroes(0x4)
+                vol.fs_mntorder = zeroes(0x4)
+                AAPL,phandle = 214
+
+            }
+            preboot-vol {
+                vol.fs_mntopts = zeroes(0x16)
+                vol.fs_type = zeroes(0x3)
+                vol.fs_role = zeroes(0x4)
+                vol.fs_name = zeroes(0x8)
+                vol.fs_file = zeroes(0x11)
+                vol.fs_passno = zeroes(0x4)
+                vol.fs_mntorder = zeroes(0x4)
+                AAPL,phandle = 215
+
+            }
+            hardware-vol {
+                vol.fs_mntopts = zeroes(0x16)
+                vol.fs_type = zeroes(0x3)
+                vol.fs_role = zeroes(0x4)
+                vol.fs_name = zeroes(0x9)
+                vol.fs_file = zeroes(0x16)
+                vol.fs_passno = zeroes(0x4)
+                vol.fs_mntorder = zeroes(0x4)
+                AAPL,phandle = 216
+
+            }
+        }
+    }
+    amfm {
+        function-reg_on = zeroes(0x10)
+        function-pcie_port_control = zeroes(0xc)
+        device_type = zeroes(0x5)
+        AAPL,phandle = 217
+
+    }
+    osenvironments {
+        AAPL,phandle = 218
+
+        recovery-environment {
+            AAPL,phandle = 219
+
+            ephemeral-recovery-data-volume {
+                parent = zeroes(0xd)
+                AAPL,phandle = 220
+                replacement = zeroes(0x1e)
+                node = zeroes(0x6)
+
+            }
+            ephemeral-storage {
+                property_name = zeroes(0x12)
+                value = zeroes(0x4)
+                AAPL,phandle = 221
+
+            }
+            no-sepfw-load-at-boot {
+                property_name = zeroes(0x13)
+                value = zeroes(0x4)
+                AAPL,phandle = 222
+
+            }
+            no-protected-data-access {
+                property_name = zeroes(0x16)
+                value = zeroes(0x4)
+                AAPL,phandle = 223
+
+            }
+            amfi-allows-trust-cache-load {
+                property_name = zeroes(0x1d)
+                value = zeroes(0x4)
+                AAPL,phandle = 224
+
+            }
+            disable-av-content-protection {
+                property_name = zeroes(0x1e)
+                value = zeroes(0x4)
+                AAPL,phandle = 225
+
+            }
+            use-recovery-securityd {
+                property_name = zeroes(0x17)
+                value = zeroes(0x4)
+                AAPL,phandle = 226
+
+            }
+            disable-accessory-firmware {
+                property_name = zeroes(0x1b)
+                value = zeroes(0x4)
+                AAPL,phandle = 227
+
+            }
+            apple-trusted-code {
+                property_name = zeroes(0x1c)
+                value = zeroes(0x4)
+                AAPL,phandle = 228
+
+            }
+            boot-args-not-allowed {
+                property_name = zeroes(0x12)
+                value = zeroes(0x1)
+                AAPL,phandle = 229
+
+            }
+            disallow-whitelist-disabled {
+                property_name = zeroes(0x18)
+                value = zeroes(0x4)
+                AAPL,phandle = 230
+
+            }
+        }
+        diagnostics-environment {
+            AAPL,phandle = 231
+
+            disable-transport-rm {
+                property_name = zeroes(0x15)
+                value = zeroes(0x4)
+                AAPL,phandle = 232
+
+            }
+            no-protected-data-access {
+                property_name = zeroes(0x16)
+                value = zeroes(0x4)
+                AAPL,phandle = 233
+
+            }
+            amfi-allows-trust-cache-load {
+                property_name = zeroes(0x1d)
+                value = zeroes(0x4)
+                AAPL,phandle = 234
+
+            }
+            redacted-node-3 {
+                redacted-property-0 = zeroes(0xf)
+                redacted-property-1 = zeroes(0x4)
+                redacted-property-3 = zeroes(0x4)
+
+            }
+            enable-sep-rm {
+                property_name = zeroes(0xe)
+                value = zeroes(0x4)
+                AAPL,phandle = 236
+
+            }
+            boot-args-not-allowed {
+                property_name = zeroes(0x12)
+                value = zeroes(0x1)
+                AAPL,phandle = 237
+
+            }
+            disallow-whitelist-disabled {
+                property_name = zeroes(0x18)
+                value = zeroes(0x4)
+                AAPL,phandle = 238
+
+            }
+            security-not-downgradable {
+                property_name = zeroes(0x16)
+                value = zeroes(0x4)
+                AAPL,phandle = 239
+
+            }
+            apple-trusted-code {
+                property_name = zeroes(0x1c)
+                value = zeroes(0x4)
+                AAPL,phandle = 240
+
+            }
+            amfi-exec-req-tc-overrideable {
+                property_name = zeroes(0x1e)
+                value = zeroes(0x4)
+                AAPL,phandle = 241
+
+            }
+        }
+        darwinos-ramdisk-environment {
+            AAPL,phandle = 242
+
+            ephemeral-recovery-data-volume {
+                parent = zeroes(0xd)
+                AAPL,phandle = 243
+                replacement = zeroes(0x1e)
+                node = zeroes(0x6)
+
+            }
+            ephemeral-storage {
+                property_name = zeroes(0x12)
+                value = zeroes(0x4)
+                AAPL,phandle = 244
+
+            }
+            no-protected-data-access {
+                property_name = zeroes(0x16)
+                value = zeroes(0x4)
+                AAPL,phandle = 245
+
+            }
+            boot-args-not-allowed {
+                property_name = zeroes(0x12)
+                value = zeroes(0x1)
+                AAPL,phandle = 246
+
+            }
+            disallow-whitelist-disabled {
+                property_name = zeroes(0x18)
+                value = zeroes(0x4)
+                AAPL,phandle = 247
+
+            }
+            no-sepfw-load-at-boot {
+                property_name = zeroes(0x13)
+                value = zeroes(0x4)
+                AAPL,phandle = 248
+
+            }
+        }
+        kcgen-environment {
+            AAPL,phandle = 249
+
+            apple-trusted-code {
+                property_name = zeroes(0x1c)
+                value = zeroes(0x4)
+                AAPL,phandle = 250
+
+            }
+            boot-args-not-allowed {
+                property_name = zeroes(0x12)
+                value = zeroes(0x1)
+                AAPL,phandle = 251
+
+            }
+            disallow-whitelist-disabled {
+                property_name = zeroes(0x18)
+                value = zeroes(0x4)
+                AAPL,phandle = 252
+
+            }
+            amfi-exec-req-tc {
+                property_name = zeroes(0x11)
+                value = zeroes(0x4)
+                AAPL,phandle = 253
+
+            }
+        }
+        recoveryos-environment {
+            AAPL,phandle = 254
+
+            csr-allow-device-configuration {
+                property_name = zeroes(0x1f)
+                value = zeroes(0x4)
+                AAPL,phandle = 255
+
+            }
+            security-not-downgradable {
+                property_name = zeroes(0x16)
+                value = zeroes(0x4)
+                AAPL,phandle = 256
+
+            }
+            apple-trusted-code {
+                property_name = zeroes(0x1c)
+                value = zeroes(0x4)
+                AAPL,phandle = 257
+
+            }
+            only-dmgboot-boot-args-allowed {
+                property_name = zeroes(0x12)
+                value = zeroes(0x4)
+                AAPL,phandle = 258
+
+            }
+            disallow-whitelist-disabled {
+                property_name = zeroes(0x18)
+                value = zeroes(0x4)
+                AAPL,phandle = 259
+
+            }
+            amfi-exec-req-tc-overrideable {
+                property_name = zeroes(0x1e)
+                value = zeroes(0x4)
+                AAPL,phandle = 260
+
+            }
+        }
+        upgrade-environment {
+            AAPL,phandle = 261
+
+            apple-trusted-code {
+                property_name = zeroes(0x1c)
+                value = zeroes(0x4)
+                AAPL,phandle = 262
+
+            }
+            enable-sep-rm {
+                property_name = zeroes(0xe)
+                value = zeroes(0x4)
+                AAPL,phandle = 263
+
+            }
+            boot-args-not-allowed {
+                property_name = zeroes(0x12)
+                value = zeroes(0x1)
+                AAPL,phandle = 264
+
+            }
+            disallow-whitelist-disabled {
+                property_name = zeroes(0x18)
+                value = zeroes(0x4)
+                AAPL,phandle = 265
+
+            }
+            amfi-exec-req-tc {
+                property_name = zeroes(0x11)
+                value = zeroes(0x4)
+                AAPL,phandle = 266
+
+            }
+        }
+    }
+}
