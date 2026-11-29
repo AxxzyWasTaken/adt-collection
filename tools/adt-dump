@@ -1,0 +1,250 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-2.0-or-later
+"""Export and verify redacted Apple Device Tree text."""
+
+import argparse
+import importlib
+import os
+from pathlib import Path
+import re
+import stat
+import tempfile
+
+from adt import ADTNodeStruct
+from redact import (CHOSEN, EXPLICIT_PRIVATE, PRIVATE_NODES, approved_label, export,
+                    read_labels, rendered_value)
+from scan import (BOARD, NODE, PROPERTY, SENSITIVE, SYSCFG, VERSION_FIELDS, ZERO,
+                  entries, indicators, owner_pattern, value_hits)
+
+TOOLS = Path(__file__).resolve().parent
+PROC_ADT = Path('/proc/device-tree-adt')
+# live/: dumped from a running Mac. extracted/: read from a restore image.
+KINDS = ('live', 'extracted')
+RELEASE = re.compile(r'(?:0|[1-9]\d*)(?:\.(?:0|[1-9]\d*)){1,3}\Z')
+FILE = re.compile(r'(t\d{4})-([jkt]\d{2,4}[a-z]{0,3})\.txt\Z')
+SYSTEM_VERSIONS = {
+    'iBoot-8422.141.2': '13.5',
+    'iBoot-13822.61.10': '26.2',
+    'mBoot-18000.161.9': '26.5.1',
+    'mBoot-18000.161.10': '26.6.2',
+    'mBoot-20457.1.29': '27.0',
+    'mBoot-20457.41.3': '27.2',
+}
+
+
+def properties(node):
+    return {p.name: p.value for p in node.properties}
+
+
+def known_boards():
+    return dict(line.split('\t') for line in (TOOLS / 'boards.tsv').read_text().splitlines())
+
+
+def metadata(tree, restore_version=None):
+    root = properties(tree)
+    children = {properties(child)['name'].rstrip(b'\0'): properties(child)
+                for child in tree.children}
+    board = root.get('target-type', b'').rstrip(b'\0').decode('ascii')
+    if not BOARD.fullmatch(board) and not re.fullmatch(r't\d{3,4}', board):
+        compatible = root.get('compatible', b'').partition(b'\0')[0].decode('ascii')
+        board = compatible.removesuffix('AP')
+    board = board.lower().removesuffix('ap')
+    chosen = children.get(b'chosen', {})
+    # A live tree is built by the OS loader (the stub's iBoot/mBoot, chosen/firmware-version),
+    # not by the system firmware, so the loader's release names the directory.
+    loader = chosen.get('firmware-version', b'').rstrip(b'\0').decode('ascii')
+    system = chosen.get('system-firmware-version', b'').rstrip(b'\0').decode('ascii')
+    source = loader if SYSTEM_VERSIONS.get(loader) else system
+    if source:
+        version = SYSTEM_VERSIONS.get(source)
+        if not version or restore_version:
+            raise ValueError('loader firmware version is unknown or conflicts with --restore-version')
+    else:
+        version = restore_version
+    if not version or not RELEASE.fullmatch(version):
+        raise ValueError('no confirmed macOS version')
+    chip = chosen.get('chip-id', b'')
+    soc = f't{int.from_bytes(chip, "little"):04x}' if len(chip) == 4 and chip != bytes(4) else None
+    if soc is None:
+        soc = known_boards().get(board) or root.get('platform-name', b'').rstrip(b'\0').decode('ascii')
+    if not soc:
+        arm_io = children.get(b'arm-io', {}).get('compatible', b'')
+        match = re.search(rb'(?:^|\0)(?:arm-io,)?(t\d{4})(?:\0|$)', arm_io)
+        soc = match[1].decode() if match else None
+    filename = f'{soc}-{board}.txt'
+    if not FILE.fullmatch(filename):
+        raise ValueError('unable to identify the physical SoC and board')
+    return Path('extracted' if restore_version else 'live') / version / filename
+
+
+def document_hits(text, labels, owners=None, expected=None):
+    firmware = {}
+    if not text.endswith('\n') or not text.isascii() or any(
+            ord(c) < 0x20 and c != '\n' for c in text):
+        yield 1, 'unexpected text encoding'
+        return
+    nodes = []
+    root_seen = False
+    for line_number, line in entries(text):
+        if not line:
+            continue
+        if line == '    ' * (len(nodes) - 1) + '}' and nodes:
+            nodes.pop()
+            continue
+        if NODE.fullmatch(line):
+            name = line.strip()[:-2]
+            if line != '    ' * len(nodes) + name + ' {' or (
+                    not nodes and (root_seen or name != 'device-tree')):
+                yield line_number, 'invalid node structure'
+            if not (approved_label(name, 'N', labels, owners) or
+                    re.fullmatch(r'redacted-node-\d+', name)):
+                yield line_number, 'unrecognized node label'
+            nodes.append((name, set()))
+            root_seen = True
+            continue
+        prop = PROPERTY.fullmatch(line)
+        if not nodes or not prop or not line.startswith('    ' * len(nodes) + prop[1] + ' = '):
+            yield line_number, 'invalid property structure'
+            continue
+        key, value = prop.groups()
+        if key in nodes[-1][1] or key == 'name':
+            yield line_number, 'duplicate or implicit property'
+        nodes[-1][1].add(key)
+        placeholder = re.fullmatch(r'redacted-property-\d+-*', key)
+        if not (placeholder or approved_label(key, 'K', labels, owners) or
+                re.fullmatch(r'UnusedStringProperty\d*', key)):
+            yield line_number, 'unrecognized property label'
+        if ZERO.fullmatch(value):
+            continue
+        template = SYSCFG.fullmatch(value)
+        if template:
+            if template[1] not in labels['S'] or set(indicators(template[1], owners)):
+                yield line_number, 'unrecognized syscfg key'
+            continue
+        path = [name for name, _ in nodes[1:]]
+        hidden = any(name in PRIVATE_NODES or name.startswith('redacted-node-') for name in path)
+        chosen = path[:1] == ['chosen'] and (len(path) != 1 or key not in CHOSEN | VERSION_FIELDS)
+        if (placeholder or hidden or chosen or key in EXPLICIT_PRIVATE or SENSITIVE.search(key)
+                or not rendered_value(key, value, labels)):
+            yield line_number, 'value outside hardware allowlist'
+        if expected is not None:
+            version, soc, board = expected
+            if not path and key == 'target-type' and BOARD.fullmatch(value):
+                if value.lower().removesuffix('ap') != board:
+                    yield line_number, 'board disagrees with the filename'
+            if path == ['chosen'] and key == 'chip-id' and re.fullmatch(r'[0-9]+', value):
+                chip = int(value)
+                if chip and f't{chip:04x}' != soc:
+                    yield line_number, 'SoC disagrees with the filename'
+            if path == ['chosen'] and key in ('firmware-version', 'system-firmware-version'):
+                version_value = value
+                if re.fullmatch(r'(?:[a-f0-9]{2})+', value):
+                    version_value = bytes.fromhex(value).rstrip(b'\0').decode('ascii', errors='replace')
+                firmware[key] = (line_number, version_value)
+        for hit in sorted(value_hits(key, value, owners)):
+            yield line_number, hit
+    if expected is not None:
+        for key in ('firmware-version', 'system-firmware-version'):
+            line_number, value = firmware.get(key, (0, ''))
+            if SYSTEM_VERSIONS.get(value) or (key == 'system-firmware-version' and value):
+                if SYSTEM_VERSIONS.get(value) != expected[0]:
+                    yield line_number, 'loader firmware disagrees with the version directory'
+                break
+    if nodes or not root_seen:
+        yield 1, 'incomplete tree'
+
+
+def check_path(path):
+    match = FILE.fullmatch(path.name)
+    if (not match or not RELEASE.fullmatch(path.parent.name) or path.is_symlink()
+            or path.parent.parent.name not in KINDS):
+        return False
+    return known_boards().get(match[2], match[1]) == match[1]
+
+
+def verify_path(path, labels, owners):
+    if not check_path(path):
+        print(f'{path}: invalid collection path')
+        return False
+    try:
+        text = path.read_bytes().decode('ascii')
+        expected = (path.parent.name, *FILE.fullmatch(path.name).groups())
+        hits = list(document_hits(text, labels, owners, expected))
+    except (OSError, UnicodeError):
+        print(f'{path}: unreadable or non-ASCII text')
+        return False
+    for line, reason in hits:
+        print(f'{path}:{line}: {reason}')
+    return not hits
+
+
+def write_dump(data, output_root, restore_version, labels, owners):
+    relative = metadata(ADTNodeStruct.parse(data), restore_version)
+    result = export(data, labels, owners)
+    expected = (relative.parent.name, *FILE.fullmatch(relative.name).groups())
+    hits = list(document_hits(result, labels, owners, expected))
+    if hits:
+        reasons = ', '.join(sorted({f'{line} {reason}' for line, reason in hits}))
+        raise ValueError(f'generated dump failed verification ({reasons})')
+    output = output_root / relative
+    if output.parent.is_symlink():
+        raise ValueError('version directory is a symlink')
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(mode='w', encoding='ascii', dir=output.parent,
+                                     prefix='.adt-dump-', delete=False) as file:
+        temporary = Path(file.name)
+        try:
+            file.write(result)
+            file.close()
+            os.link(temporary, output)
+        finally:
+            temporary.unlink()
+    return relative
+
+
+def proxy_data():
+    target = os.environ.get('AURADEVICE') or os.environ.get('M1N1DEVICE')
+    if not target or not Path(target).is_absolute() or not stat.S_ISCHR(Path(target).stat().st_mode):
+        raise ValueError('set AURADEVICE or M1N1DEVICE to the local proxy character device')
+    os.environ.update(AURADEVICE=target, M1N1DEVICE=target)
+    try:
+        setup = importlib.import_module('aura.setup')
+    except ModuleNotFoundError as exc:
+        if exc.name != 'aura':
+            raise
+        setup = importlib.import_module('m1n1.setup')
+    return setup.u.get_adt()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--from', dest='source', type=Path, default=PROC_ADT)
+    mode.add_argument('--from-file', dest='input_file', type=Path)
+    mode.add_argument('--from-proxy', action='store_true')
+    mode.add_argument('--check', metavar='FILE', type=Path, nargs='+')
+    parser.add_argument('--output-root', type=Path, default=Path('.'))
+    parser.add_argument('--restore-version', metavar='VERSION',
+                        help='verified macOS release of a restore-image ADT')
+    parser.add_argument('--owners', type=Path, help='private file containing owner names and aliases')
+    args = parser.parse_args()
+    try:
+        labels = read_labels(TOOLS / 'labels.tsv')
+        owners = owner_pattern(args.owners)
+        if args.check:
+            results = [verify_path(path, labels, owners) for path in args.check]
+            print(f'{len(results)} files checked, {results.count(False)} failed')
+            return int(not all(results))
+        data = proxy_data() if args.from_proxy else (args.input_file or args.source).read_bytes()
+        print(write_dump(data, args.output_root, args.restore_version, labels, owners))
+        return 0
+    except (OSError, ImportError) as exc:
+        parser.exit(1, f'ADT operation failed ({type(exc).__name__})\n')
+    except ValueError as exc:
+        parser.exit(1, f'ADT operation failed: {exc}\n')
+    except Exception as exc:
+        parser.exit(1, f'ADT operation failed ({type(exc).__name__})\n')
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())
